@@ -29,3 +29,10 @@ I find it a hassle to maintain such links by hand. I have written external tools
 In the meantime, some of the wiki pages added here will probably be orphaned, findable only by search. Too bad. Motivates resuscitating my wiki link maintenance tools and TOC generator.
 
 BTW,  here is the first  actual content page: [[Training Custom Words is Usually Not Needed]]. Yeah, I have linked here, but I suspect I will not always do this because  it is a hassle that is easily avoided by the appropriate tools.
+
+
+== Links to Pages ==
+
+[[Training Custom Words is Usually Not Needed]]
+
+[[WISH: Acronym Mode]]
