@@ -4,7 +4,9 @@
 
 The Dragon Masters recommend AVOIDING training custom vocabulary entries.  Usually providing written\\spoken forms  avoids the need to train such custom vocabulary entries, and is more maintainable because you do not need to retrain them when you create a new profile and import the custom words that you saved earlier.
 
-= DETAIL - my (Ag) original post on this thread =
+= DETAIL =\
+
+== Starting from my (Ag) original post on this thread ==
 
 From KnowBrainer forum [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35831 Do I need to train custom phrases?]. 
 
