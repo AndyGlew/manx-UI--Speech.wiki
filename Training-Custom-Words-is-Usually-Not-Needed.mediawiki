@@ -4,7 +4,7 @@
 
 The Dragon Masters recommend AVOIDING training custom vocabulary entries.  Usually providing written\\spoken forms  avoids the need to train such custom vocabulary entries, and is more maintainable because you do not need to retrain them when you create a new profile and import the custom words that you saved earlier.
 
-= DETAIL =\
+= DETAIL =
 
 == Starting from my (Ag) original post on this thread ==
 
