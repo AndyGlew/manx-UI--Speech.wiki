@@ -25,7 +25,7 @@ First, I often  pause in dictating, and I'm not dictating long fluid sentences. 
 
 Second, I often use software that is not speech ready. Where the speech recognition system cannot see everything that is in the existing Word document.
 
- But furthermore...
+But furthermore...
 
 in some ways you can say  that there is context sensitivity here, but the context is greater than recently pronounced words. Perhaps if the speech recognition tool knew what I was working on,  e.g. whether I am in a PowerPoint diagram,  Or if it could look at the entire document and see that I am writing a technical spec for your hardware.   
 
