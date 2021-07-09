@@ -15,3 +15,13 @@ Pointers to  and discussion about more comprehensive speech packages like Dragon
 Obviously, discussion in the wiki, code in the repo, with the usual crap that  should be in the wiki but needs to be in the repo for stupid reasons.
 
 = [[Why the Name?]] =
+
+= Finding Stuff in This Wiki =
+
+Ideally every wiki page would be organized in a table of contents and/or referenced from some other wiki page,  so that starting from the  root of the wiki, [[Home]]  in this GitHub wiki,  all pages could be enumerated.
+
+Unfortunately this GitHub wiki does not have automatic tools to create and maintain such a table of contents, as far as I know.  and I find it a hassle to maintain such links by hand, based on the long experience with wikis. I have written external tools in the past, and will probably provide such a tool in the code repo for this wiki, but have not yet.
+
+In the meantime, some of the wiki pages added here will probably be orphaned, findable only by search. Too bad. Motivates  resuscitating my wiki link maintenance tools and TOC generator.
+
+BTW,  here is the first  actual content page: [[Training Custom Words is Usually Not Needed]]. Yeah, I have linked here, but I suspect I will not always do this because  it is a hassle that is easily avoided by the appropriate tools.
