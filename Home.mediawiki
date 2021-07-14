@@ -37,5 +37,6 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 
 [[WISH: Acronym Mode]]
 
-[[Impediments to Automation for Speech Commands]]
-*  generically [[Impediments to Automation]]
+[[ Speech Commands for EMACS]]
+* Generically: [[Impediments to Automation for Speech Commands]]
+* Generically^2: [[Impediments to Automation]]
