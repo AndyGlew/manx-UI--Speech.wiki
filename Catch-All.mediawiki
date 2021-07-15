@@ -1,5 +1,12 @@
 This page is a "Catch-All",  a place to put random notes and clippings.  with the intention of later, eventually, organizing them reasonably.
 
+== Pages ==
+
+As I mentioned on the [[Home]] page, I may create pages that are orphaned from their birth, i.e. that are not linked from any other page (because the GitHub wiki has a new page button which makes this easy).  I also hope/plan to revive&port my tools that generate a table of contents for the wiki, amenable to both human editing or logical structure and automatic tracking of orphans and non-TOC-ed pages from where referenced.
+
+But I will often just create a link then click on it. Easy enough, and does make it moderately easier to find --- at least until the point where it becomes confusing as to where to look to find a page (hint: page search works best, at least until the TOC are available).
+
+
 == KnowBrainer forum threads ==
 
 The following are pointers to particular KnowBrainer forum threads that I found particularly useful.  however, because threaded discussions meander, and it is  often inefficient to have to read the entire thread to attract the best nuggets, I hope to be able to do so in wiki pages eventually.  until then, links to the threads.
@@ -12,6 +19,7 @@ Switching between multiple languages
 ** no built-in commands for switching between languages/profiles, since Dragon profiles are not running during the switch. Automate via AutoHotKey or the like
 ** built-in command "previous user profile"
 *** R.Wilke: may need to restart Dragon to clear out crust left in buffers when you switch profile this way
+*** R.Wilkie command prettifies this, allowing you to give a name like switch to German when in English. TBD: put script in repo
 
 
 To Train or Not to Train? A:  avoid training if possible
