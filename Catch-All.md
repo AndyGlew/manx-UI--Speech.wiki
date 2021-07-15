@@ -20,7 +20,12 @@ To Train or Not to Train? A:  avoid training if possible
 ** Dragon's  incorrect output text for a misrecognition is a good candidate for the spoken form of a custom word
 *** Ag:  as long as it is not something that you often stay in other circumstances, perhaps with other pronunciations
 
-      
+The following quotes  are taken from the thread above.
+
+Alan Cantor: "Misrecognitions are inevitable with Dragon. If we accept this reality, then the goal becomes to know how to repair mistakes quickly rather than to try (and usually fail) to improve Dragon's accuracy through training."
+     
+Edgar: 
+> When I add a new word I always train it three or four times then follow the same procedure with Notepad. Part of this training is not so much to train Dragon to train me! If I record a training session, then listening to the recording, I often notice subtle differences in the way I pronounce the word in question. The training process helps to develop "muscle memory" between my tongue and my brain.
 
 == Books on Dragon ==
 
