@@ -6,6 +6,8 @@ As I mentioned on the [[Home]] page, I may create pages that are orphaned from t
 
 But I will often just create a link then click on it. Easy enough, and does make it moderately easier to find --- at least until the point where it becomes confusing as to where to look to find a page (hint: page search works best, at least until the TOC are available).
 
+[[Dragon recognition modes - Normal Versus Dictation Versus Command Versus Numbers Versus Spell]]
+
 
 == KnowBrainer forum threads ==
 
