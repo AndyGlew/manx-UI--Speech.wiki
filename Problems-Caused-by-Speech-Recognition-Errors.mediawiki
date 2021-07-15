@@ -1,0 +1,50 @@
+When you are simply dictating text to an application that has no keyboard control sequences, no keyboard shortcuts or menu navigation, speech recognition errors are not usually very harmful. If the wrong word is inserted, you undo it.
+
+However, AFAIK all Windows apps have menu navigation keys, so this hypothetical cannot occur.
+
+Of course, even in the Dragon dictation only recognition mode there are certain built-in commands, and recognition errors can occur there. but again these are not very serious.
+
+In all other situations recognition errors can occur, and they can accidentally cause unintended commands to be executed, often via unintended keyboard shortcuts. This page discusses such situations. They may be surprising, or even result in significant loss of data.
+
+= speech commands misrecognized as dictation =
+
+This is mostly just annoying. Except for the cases where dictation may be interpreted as keyboard control sequences. which occurred often enough to me (Ag), that I developed the following mitigation:
+
+MITIGATION: I require a prefix like "Draco" in front of almost every speech command I have defined. This greatly reduces the frequency of command-to-dictation recognition errors. and allows me to stay in Normal a.k.a. Dictation & Command recognition mode.
+
+Instead of using my prefix hack, you can simply use the Command only recognition mode, switching into Dictation as required. 
+
+However, many of us find such recognition mode switching clumsy, which is why Normal a.k.a. Dictation & Command mode was created.
+
+You can stay in command mode when you want to avoid errors, and switch back to normal mode when you need to dictate. although the standard recognition mode switching commands like "Start Normal Mode" or "Normal Mode On/Off" are annoying, you can define shorter commands if you wish for these modes.
+
+Note: 
+
+Dictation may be interpreted as keyboard control sequences in 2 ways:
+
+1. The target application may have keyboard control sequences that start with unmodified keystrokes like A (for archive)
+
+2. The dictation may contain Unicode characters that are interpreted as special keystrokes by the target application. E.g. special symbols like dash and section and ellipsis (spoken form dot dot dot) are often recognized as repeat counts by GNU EMACS. Unfortunately, there does not seem to be away of creating conditional vocabulary.
+
+MITIGATION: I have deleted some of these Unicode written form vocabulary entries to avoid problems. One can create speech commands to enable them in applications that do not have this vulnerability, at the cost of fluency in dictation.
+
+
+= keyboard control sequences that start with unmodified letters =
+
+Most apps have [[keyboard control sequences]] that start with modified keys like alt-A, or special characters like Home.
+
+When a command is misrecognized as dictation, text which is for the most part ordinary printable characters (and sometimes unicode)
+is sent to the application.   When the keyboard control sequences all begin with modified keys, the misrecognition will simply be inserted as text, and can be simply undone.
+
+However, some applications use unmodified keyboard control sequences. E.g. Google Slides uses unmodified j/k/r/e to move between comments, s/a or speaker notes, l to toggle the laser pointer, b show a blank black slide, any key to return the presentation from a blank black slide, k/u/o who control the video player, c/f/m new toggle captions or full-screen or mute.
+
+if a command that you want to say is misrecognized as dictation, and you are in one of the contexts where these ordinary letters are recognized as keyboard shortcuts, lots of strange things can happen. The list above does not look all that dangerous - none of these actually delete files or slides. But at the very least accidentally inserting unmodified letters can change what you are looking at.
+
+(It's worth pointing out that turning a laser pointer on and off by accident could be harmful - but laser pointers are not that common, and people who control presentations by voice are even less common...)
+
+in other applications you can actually delete stuff, sometimes without undo. :-(
+
+MITIGATION: I have gone so far as creating AutoHotKey scripts to completely disable sending of unmodified letters to some Thunderbird windows that were especially vulnerable to unmodified key sequences.
+
+
+
