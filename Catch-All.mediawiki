@@ -4,6 +4,16 @@ This page is a "Catch-All",  a place to put random notes and clippings.  with th
 
 The following are pointers to particular KnowBrainer forum threads that I found particularly useful.  however, because threaded discussions meander, and it is  often inefficient to have to read the entire thread to attract the best nuggets, I hope to be able to do so in wiki pages eventually.  until then, links to the threads.
 
+Switching between multiple languages
+* https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35837
+* single language e.g. French/German/Dutch/Spanish/Italian all come with English
+* more languages than XX+ English => Multiple installations on top of each other => In same tree, must be same version
+* change user profile to switch languages
+** no built-in commands for switching between languages/profiles, since Dragon profiles are not running during the switch. Automate via AutoHotKey or the like
+** built-in command "previous user profile"
+*** R.Wilke: may need to restart Dragon to clear out crust left in buffers when you switch profile this way
+
+
 To Train or Not to Train? A:  avoid training if possible
 * https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35818
 *  briefly
