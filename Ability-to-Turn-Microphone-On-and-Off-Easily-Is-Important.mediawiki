@@ -1,0 +1,159 @@
+What the title says.. Well doh!
+
+But there is more here the eye,  and it is a surprisingly big obstacle to users of speech recognition.
+
+In an ideal world  the artificial intelligence in your PC might be listening to everything you say, and might be able to find when you're talking to it versus somebody else. But we don't live in an ideal world, so we have to speak into a microphone, turning the microphone on and off.
+
+---+  the standard basics
+
+Of course, if you have started using Dragon you know how to turn Dragon on and off using the button,  e.g.  when the button in the DragonBar is red/off  press it to turn green/on.  similarly in the system tray, and with the classic DragonBar.
+
+This works great unless you have trouble moving the mouse  and clicking the mouse.
+
+You may start Dragon  automatically when your PC boots. Works great, until you need to restart Dragon.
+
+Of course there are Dragon Hotkeys (DragonBar > Options > Hot keys.    but then you have the standard problem with hotkeys:  what key  combination do you use?  lots of different apps use lots of different hotkeys, and although you might be set if you  only use a certain set of apps, if your  use is evolving, quite likely you will conflict at some point. Plus, of course, there needs to be away to type the hotkey, which is difficult for some of us.
+
+The default hotkey for microphone on/off is + on the numeric keyboard.   that is a bit of a pain for laptops and other keyboards that do not have a numeric pad. It is also a pain because quite a few applications use  that same hotkey.
+
+For the record, I use ctrl+alt+shift F12  as my microphone on/off hotkey.  Having migrated through several other hot keys for this purpose.   but this hotkey has problems just like every other hotkey I've tried. ftr^2,  both my laptop and my desktop keyboard are compact 60% or 75% keyboards. no numeric pad, even home/end require pressing a function key, as do printscreen, ScrollLock, pause, and insert,  and the multimedia keys.
+
+==  Press-To-Talk ==
+
+many people like  Press-To-Talk (PTT) features.  Dragon has a hotkey for this, as do some very pleasant  microphones, both handheld and wearable.
+
+PTT is especially useful as a solution to the problems  caused by dragons implementation of Go-To-Sleep, described below.
+
+If you have a PTT key on your headset, I'm jealous.
+
+A PTT hotkey is quite nice on your keyboard, if you can find a key to use. Dragon has no default  PTT hotkey. 
+
+An important restriction of the PTT Hotkey in Dragon is that it must be a single key, not  a key combination.  AHK can be used to overcome  this restriction, but it's a hassle, especially if you find pressing multiple keys at the same time difficult.
+
+For the record I use F11 as my PTT hotkey. But I have frequently found myself disabling it, because F11 is used by quite a few apps.
+
+for the record squared,  I also  wear a PTT hotkey on my wrist. See below.
+
+== The problem with "microphone off"  ==
+
+Dragon's "microphone off" command is great, but it doesn't allow you to turn the microphone on,  because Dragon  is not listening.
+
+This is a fairly  standard problem in user interface design, not specific  to speech.  e.g. if you wish to completely swap your keyboard or mouse command bindings to some other set, you can't get back unless there's a corresponding command in the target.  e.g. if you have a command to turn off your mouse or touchpad because it is annoying, e.g. palm errors, you can't turn it on by  the touchpad, you have to use something else like the keyboard, or a special  reserved gesture.
+
+See various mitigations like PCByVoice  "Restart Dragon",   Dragon's  Microphone On hotkey,  various other buttons, and PTT above.
+
+== The problem with Dragon "Go to sleep" ==
+
+ Dragon's "Go to sleep  speech command is supposed to allow you to turn it back on by saying "Wake up".   this would be great if it were reliable.  unfortunately, many of us have found that it is not reliable.
+
+ Think about it: Dragon must be listening for the "go to sleep" command.  so the microphone is not actually turned off.
+
+the problem with Dragon's implementation is that speech  input often gets buffered while asleep Dragon has to process everything that is buffered before it gets to the "go to sleep" command. This can take a long time. Many posts on the KnowBrainer forum complain about it.  I have timed it taking from 15 seconds to more than a minute :-(
+
+ this is obviously a broken implementation. PCByVoice is "Microphone On"  command shows how it has to be done:   simple specialized recognizers   that run independent of the full speech recognition processing. (I trust that  Leslie will tell me  I am wrong about this implementation. nevertheless, something that does not have the latency that Dragon has in terms of processing "wake up".)
+
+Indeed, many of us  have observed  that anything that involves multiple processes and buffered  queues  and produce hangs. Longtime users complain about Dragon having split its programs into different processes quite a few versions ago.
+
+it is not just a problem with buffered input.  Eg I just said "goto sleep" followed immediately by "wake up", and it took almost a minute to do so.  Sometimes "go to sleep" also has a long latency, which can be problematic.
+
+=== Avoid   leaving Dragon asleep for a long time ===
+
+the experts on the KnowBrainer forum recommend that "go to sleep" be avoided, or at least only used for very short intervals. If you need  to disable Dragon for longer, say "microphone off" or use some other way of turning Dragon off, and wake it up in the complementary some other way. See below.
+
+====  Microphone timeout ====
+
+ for the record:
+
+ soon after I (re-) started using Dragon, I  tried to  completely disable the "go to sleep" command. The closest I could come was to DragonBar > right >options >miscellaneous > "Put the microphone to sleep after ##  minutes"  to a very large number like 999.  
+
+  I tried to implement AutoHotKey timer code that  would turn the microphone off after a while. Unfortunately AutoHotKey cannot easily distinguish between  events emitted by Dragon and events emitted by conventional keyboards and mice.   the straightforward timeout to microphone off would probably work for somebody who cannot use a keyboard or mouse at all, but I can do so, I just prefer not to.  (I can imagine solutions to this problem, but I tried a different technique as described  below
+
+ at the moment I  have set "Put the microphone to sleep after ##  minutes"  to  what should be a reasonable number like five minutes.   and I have AutoHotKey code that detects when Dragon is  sleeping, and parens the Dragon microphone off.  i.e. I am using Dragon's own attention of speech idleness,  Rather than closing up my own.
+
+ this works best when I turn the Dragon microphone off immediately when I detect Dragon sleeping.   It should be possible to code it so that I can let Dragon stay asleep for a reasonable period of time, like a 1-5  minutes. Unfortunately, even leaving Dragon asleep for five minutes can lead to stalls and hangs.
+
+ I currently do this by pulling in a timer interrupt. such polling  interferes with power saving.  it would be better to use events,  of I don't know if  appropriate events are  available, e.g.  you could  that a timer in the future every time a speech utterance is detected -  trading off more  home run at utterance time but none run  went silent except for the timeout handler, versus polling  run less frequently than utterances but always running whether silent or not.
+
+
+== PCByVoice  SpeechStart+ "Microphone On" ==
+
+this is a very nice  add on the software package for Dragon, nominal price. It runs a specialized recognizer that handles only a few specialized terms, like "microphone on"  and "restart Dragon",  that run even when Dragon is not running it. Remember, Dragon "microphone off" command does not actually turn the microphone physically off, it just tells Dragon not to take input from the microphone.
+
+ for the record, I enjoyed using PCByVoice SpeechStart+,  and I very much hope that I will enjoy it again.   I disabled it because I was casting around for possible causes of a really annoying stalls in Dragon.  folklore has it that anything involving separate processes can be a problem with respect to causing stalls. Folklore not just in the Dragon community, but  from programmers in general. Anyway, I disabled SpeechStart+  so I do not currently get like "microphone on"  and "restart Dragon".  however, the stalls persisted, and I found several other big causes of stalls  that could be remedied by configuration options. I just have not yet tried  reinstalling  SpeechStart+.  especially since I came up with other techniques that are almost as good for my usage model.
+
+==  keyboard hotkeys are a pain?  don't use the keyboard! ==
+
+=== Bluetooth media remotes -  wearable, or not ===
+
+ at the moment  I turned Dragon on/off via a hotkey. But I evade the problem of trying to find available keys on the keyboard that doesn't have any, by avoiding using the keyboard.
+
+ e.g. at the moment I am using a  bluetooth media remote control on a wristband. Actually, this remote control is a camera remote control. (TBD: should I give a product reference?  there are several perfectly good alternatives.)   the wristband that I am using has two buttons,  Media_Play_Pause and  Media_Next.   I use AutoHotKey to map  Media_Next to  ...  not  the Dragon microphone on/off hot key,  but 
+ AutoHotKey code that invokes Dragon directly. Thus avoiding the toggle effect -  I wanted to have separate buttons that I wear on my wrist 
+ new burn Dragon on and off partly, not toggle.  I bind Media_Play_Pause to  Dragon's PTT push to talk key - It's not actually a simple binding, I poll in timer  " interrupt" to detect when released.  It turns out that the media remote also repeats the Media_Play_Pause down while it is being held, interfering with Dragon performance, potentially  interleaved in key sequences  from other speech commands.  a real PTT key does not have this problem, it is only an artifact of my AutoHotKey implementation. (I suppose I could swallow  the also repeats, but that has caused other problems)
+
+ my wristband provides  PTT and  microphone-on [*],  because PTT actually acts as microphone-off when released.   so these two buttons provide three features:  PTT, and unconditional  microphone-off and microphone-on.  
+
+ there are quite a few other  Bluetooth media remotes, some of which have as many as five Media buttons, which you can use for other commands if you wish. I found  PTT/on/off  deficient for my needs, and frankly the camera remote  wristband was more comfortable.
+
+
+in any case, this wristband made  using Dragon much nicer for me.  I find it hard to press  multiple keys simultaneously or in sequence on my keyboard. Plus, I tend to walk around while dictating on my treadmill desk, so a wired button doesn't work all that well for me. (Back when I was using a wired  headset, I once accidentally pulled my laptop  off the desk, onto the treadmill, which shot it to the back of the room.)
+
+=== Anti-recommendations ===
+
+ BTW, I recommend against using presentation media remotes, e.g. the things that allow you to scroll slides forward and back in PowerPoint while walking around  a stage.   all of these that I tried generate really ugly key sequences that are hard to provide AutoHotKey  mappings for.  similarly, presentation 3d  controllers that combine a laser pointer with PowerPoint slide control. If you're going to have to hold something your hand, you might as well have a handcarried mike.   I found one  ring-based finger worn laser pointer presentation control  but it was really awkward.
+
+there are some cool "ring-based"  wearable switches. Unfortunately, I have not found any yet that I can deploy for  AutoHotKey. They have their own vendor provided software  that gets in the way. I have corresponded with some vendors of these devices, and I have hope...   to bad my patents on ring-based wearable devices  would have expired already if they had been awarded :-(
+
+=== non-keyboard buttons, e.g. mouse or trackball ==
+
+ You can use AutoHotKey to bind Mouse or trackball buttons  to microphone on/off.   I find pressing two  buttons at a time on my four button trackball much easier than pressing arbitrary ctl/alt/shift/win  modifier key combinations.  the reach is less.
+
+  similarly, you can use AutoHotKey or other tools to bind to external buttons and mini keyboards.
+
+ TBD: should I provide references to commercial products for external buttons?   I would like to use them, but they are quite expensive. They are convenient for people with limited mobility. Similarly, many  external switches can be bound. (hey this would be a good open source software/hardware project!: An Arduino or similar board that can be connected to a wide variety of switches and levers.)
+
+ external mini keyboards are less expensive. E.g. I have the x-key 1x4 and 1x16 keyboard .  however, less expensive is nevertheless quite expensive.  nice: they have LED lighting, which  and allow you to have multiple  different key-bindings.  not nice: they do not have separate LEDs per key, which some fancy keyboards have,  but no keypads that I have found
+
+ some of my friends use foot switches,  and  are happy. (I doubt that would work for PTT for me, walking on my treadmill, but it might work for other people who are more stationary.)
+
+ whether you do this  by mapping to Dragon hotkeys, or invoking code that controls Dragon directly  via COM  is up to you.   the usual toggle versus absolute on/off issue.
+
+  some of these devices  can be programmed in hardware to admit different key sequences. E.g. the x-key
+
+==  it is good to have more than one way of turning  microphone on/off ==
+
+I hope soon to return to using PCByVoice SpeechStart+'s "microphone on",  which  I found  to be one of the most pleasant approaches. But I found that nearly every tool with Dragon occasionally stalls. It is nice to have more than one.  as mentioned above, I disabled it when I was thrashing around for  causes of Dragon stalls, and I have not yet reenabled it.
+
+  at the moment I use
+
+*  my Bluetooth media remote wristband PTT/off/on
+*   mouse to the button on the DragonBar -  I can still use the mouse,  but if I use it too much it hurts
+*  I have the Dragon on/off hotkey bound to  control-shift-alt-F12, and PTT bound to F11.  I like it that they are next to each other. I wish that F12 were not used by other applications
+
+ plus  more extreme measures to turn Dragon off
+
+*  many of us use a dragon-killer .bat script  or PowerShell,  which kills not only Dragon's  engine, but several of the other processes,  services, etc.  did I mention that many bugs stalls seem to be related to having multiple processes?  I tend to put shortcuts to  this Dragon killer on my desktop, sometimes on my taskbar or bound to trackball buttons
+
+* kill  hung Dragon
+
+*  reboot/restart your PC
+
+ although I suppose these are not really good ways of controlling dictation. More like how to  start over when Dragon hangs.
+
+ whereas microphone on/off commands, whether bound to Dragon hotkeys or implemented via PCByVoice SpeechStart+ or a PTT key on your microphone or on my wristband are ways of avoiding the large number of stalls and hangs that seem to be by dragon's   "go to sleep" command.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---+  S-two-talk
