@@ -102,7 +102,7 @@ BTW, I recommend against using presentation media remotes, e.g. the things that 
 
 there are some cool "ring-based"  wearable switches. Unfortunately, I have not found any yet that I can deploy for  AutoHotKey. They have their own vendor provided software  that gets in the way. I have corresponded with some vendors of these devices, and I have hope...   to bad my patents on ring-based wearable devices  would have expired already if they had been awarded :-(
 
-=== non-keyboard buttons, e.g. mouse or trackball ==
+=== non-keyboard buttons, e.g. mouse or trackball ===
 
 You can use AutoHotKey to bind Mouse or trackball buttons  to microphone on/off.   I find pressing two  buttons at a time on my four button trackball much easier than pressing arbitrary ctl/alt/shift/win  modifier key combinations.  the reach is less.
 
@@ -117,6 +117,27 @@ some of my friends use foot switches,  and  are happy. (I doubt that would work 
 whether you do this  by mapping to Dragon hotkeys, or invoking code that controls Dragon directly  via COM  is up to you.   the usual toggle versus absolute on/off issue.
 
 some of these devices  can be programmed in hardware to admit different key sequences. E.g. the x-key
+
+=== Use the phone Luke! ===
+
+there are quite a few software packages or iPhone and  Android phones  and tablets that allow you to create "soft buttons" on the touchscreen. You can bind these to whatever you need to control your applications, like microphone on/off.
+
+One of the best of these is an iPhone tool called Quadro.ME, that allowed colorful editing, and which worked with  AppleScript command,  which are more reliable than controlling applications via keyboard  and mouse emulation.  unfortunately the people who were selling this could not make a go of it,  and as far as I know the code is not escrowed.   I still have  paid for binaries that I bought somewhere.
+
+this might be a good use of an old phone that you no longer want to pay to connect to the cell/mobile network, as long as it has Wi-Fi or Bluetooth or wired USB connectivity to the PC that you want to control Dragon on.
+
+but  this is overkill for providing a microphone on/off command.   If you are going to use it for other  pseudo-touch-button command bindings,  great, you might as well provide microphone on/off as well.   but I find speech commands in general are easier to use than touchscreens.
+
+==  speech command aliases for "microphone off" and "go to sleep" ==
+
+I have adopted Lunis's KnowBrainer suggestion  of having speech commands like "hello" and "Hey Siri" turn my microphone off -  originally to sleep.
+
+My only complaint about this is if Dragon is slow in any way, e.g. processing cute up commands and dictation,  the "microphone off"  and take a while. And I never know whether it has not recognized the off command and is queuing up garbage, or if it's just time.
+
+Usually my wristband button or mouse clicks turn Dragon off quicker, apparently bypassing to have speech utterances. But even this does not always immediately.
+
+see [[speech commands should be time interleaved with other I/O - except when they should not be]]
+
 
 ==  it is good to have more than one way of turning  microphone on/off ==
 
