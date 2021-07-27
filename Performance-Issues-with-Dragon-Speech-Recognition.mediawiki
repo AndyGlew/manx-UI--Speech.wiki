@@ -1,0 +1,107 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+== Dragon = best PC speech recognition = best way to use PC? ==
+
+Many advocates will tell you that Dragon speech recognition is not only
+the best PC speech recognition system  in terms of accuracy and performance,
+but  also that Dragon speech recognition
+is the best way to interact with a period - better than mouse  and keyboard, ...
+
+I wish I could agree.  
+
+IMHO Dragon's speech recognition accuracy is good enough.
+Although anyone who is following the literature knows that there are more accurate speech recognition systems.
+They are just not available to individual users,  and probably not suitable for generic PC control as of 2021.
+
+There are big issues with systems integration,  interacting with  application software that was not written with speech in mind.
+But beyond that...
+
+== Long-Suffered Performance Issues with Dragon ==
+
+Since [[I re-started using Dragon circa 2019]]  I have been plagued by performance issues.
+Not speech recognition accuracy performance.
+But straightforward performance issues like stalls
+where Dragon might occupy 90% of a CPU core for more than five minutes.
+Stalls that lasted so long that they might as well been  crashes of the Dragon software.
+
+NOTE: many "expert" Dragon users has said that  neither they nor any of their customers have ever encountered such performance problems,
+and that I am an isolated case.
+However, over these months other users with similar problems have surfaced from time to time on speech recognition fora.
+moreover, many people who are not regular users of speech recognition software
+they that they tried it, but it did not perform well enough.
+I suspect that most people who encountered the performance problems that I  have encountered
+would give up stop using Dragon if they had any other alternative.
+
+After  many painful months,  and with the help of many other users,
+I have  figured out how to work around  many of these performance problems.
+
+The purpose of this wiki page is to share such knowledge.
+
+==  Dragon Performance Issues and Workarounds ==
+
+=== 5-6 second stalls saying "press delete" ===
+
+2021-07-26: This issue prompted me writing this page, which I have long intended to do.   It took me the best part of three days to figure a was going on.
+
+In Thunderbird email, in the message list, I frequently delete email.  I have my own nice commands to do this, but they were so, and even simply saying "Press Delete"  on each message one after another  suffered all of 5 to 6 seconds.
+
+Empty profile => fast, < 1s.
+
+Full profile => slow.
+
+Full profile,  repeating "Press Delete"  into a text editor like Notepad or GNU EMACS => fast
+
+But full profile, Thunderbird => slow.
+
+Restored full profile from backup => fast, but  eventually it slowed down again.
+
+Inspecting Dragon.log, saw messages such as
+<code>
+... LOG (Perf): DgnSAPI paused -> BeginUtt = 6072 msec
+... DgnSREngineNotifySink->Paused took too long ... sink name=Dragon-StartApp ... 5896.8(+0) milliseconds.
+... VCmd paused -> VCmd resume = 5875 msec
+</code>
+
+and earlier saw messages such as 
+<code>
+... CPortEng::Register IDgnSREngineNotifySink = [0x844b740], sink name=Dragon-StartApp
+... Warning] S2:        word in cfgfindword found without pron <some_Strng_FiNm.txt>
+</code>
+
+It turned out that  there was a file called some_Strng_FiNm.txt  on my Windows desktop,
+that it had execute permission (Cygwin rwx------) {as did many other documents}
+and Dragon's option was set to 'Enable launching from the desktop'.
+
+Apparently  if the desktop file had a pronounceable name there was no problem. 
+But without a pronounceable name, it was apparently being given something like an empty string, 
+and  Dragon was trying to execute it over and over again.
+
+UNCLEAR: Why was this a problem when I said "Press Delete"  in Thunderbird but not in text editor apps like Emacs or Notepad? I do not know.
+Nor do I know why it was  not a problem on a fresh profile, but became a problem after the profile had been used for a day or so.
+
+But disabling the 'Enable launching from the desktop'  option eliminated the stalls.
+
+Renaming the file on the desktop  also removed the stalls.  in one case, simply changing all underscores to blanks. Apparently Dragon does not know how to infer the pronunciation od a Name_with_Underscores,  although it manages with Name-with-Hyphens.
+
+However,  fixing the filenames now is not permanent fix. I'm quite likely to  re-create such problems in the future, so I am disabling punching from the desktop for the moment.
+
+[[TBD: speech command  who turn on/off launching from desktop, and other options]]
+
+This is a special case of the performance issue mentioned above.
+
+
+
+
+
+
