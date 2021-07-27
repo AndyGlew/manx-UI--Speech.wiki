@@ -36,7 +36,7 @@ Just as the trade-off changed with packed SIMD vectors of 8 or 16 bit data.
 Note: the trade-off did not necessarily mean that  single cycle POPCOUNT would always be  the best approach.
 The trade-off depends on the distribution of patterns, and so on.
 
-TBD:  Elaborate on this topic in my [https://github.com/AndyGlew/comp-arch.net/wiki](Computer architecture wiki)
+TBD:  Elaborate on this topic in my [https://github.com/AndyGlew/comp-arch.net/wiki Computer architecture wiki]
 
 
 
