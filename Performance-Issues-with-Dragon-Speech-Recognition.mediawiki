@@ -1,4 +1,4 @@
-== Dragon = best PC speech recognition = best way to use PC? ==
+== Dragon = best PC speech recognition = best way to use PC ??? ==
 
 Many advocates will tell you that Dragon speech recognition is not only
 the best PC speech recognition system  in terms of accuracy and performance,
@@ -67,24 +67,87 @@ Furthermore -  although these are more static, and less of a problem
 And in general  I became much happier when I disabled just about every form of dynamic command that Dragon knows how to do.
 i.e. I assume that things are slow until proven otherwise.
 
-===  eventually a user profile slows down and must be thrown away and started over ===
+=== Disable as much as possible ? ===
 
-...
+If you are happy  with Dragon's default settings, great.
+
+Some of us have found that disabling standard features helps a lot:
+*  avoiding performance problems  as described elsewhere in this wiki page
+*  but also avoiding "surprises"
+
+Dragon options  worth considering disabling:
+
+* Correction
+** OFF: <code>Automatically add words to the active dictionary</code> -  if you believe this enables you will get a lot of crop in your vocabulary
+
+* Commands
+** OFF!: <code>Enable HTML support</code> -  as described elsewhere in this wiki page, and produce extremely large stalls for HTML intensive applications like Thunderbird email
+** ?OFF?: <code>Enable Web search Commands</code> and <code>Enable Desktop search commands</code> -  usually do not produce any damage, but can take you  by surprise
+** ?OFF?: <code>Enable E-mail and Calendar commands</code> -  disable especially if you do not use the rather limited set of email and calendar apps  that Dragon  provide support for.  e.g. I use Thunderbird, not Outlook.
+** ?OFF?: <code>Enable Cut shortcut commands</code> and <code>Enable Delete shortcut commands</code> -  these can easily result in loss of data, and Microsoft Windows apps have very limited undo capabilities
+** ?OFF?: <code>Enable launching from the start menu</code> -  not too bad -  not be very surprising, except when a new application has been added -  but unfortunately has sometimes produced fairly significant slowdowns - I (Ag)  disable it
+** OFF: <code>Enable launching from the Desktop</code> -  and cause some bad surprises as file get added, and has produced  some very annoying slowdowns -  in my case, resulting in loss of 2 to 3 days of work as I chased down the problem.
+** <code>More commands</code>
+*** OFF: Natural Language Commands for Word/Excel/PowerPoint/WordPerfect --  disable if you don't use these things  frequently, and possibly even if you do
+*** Twitter ...
+
+* Miscellaneous
+** <code>Speed vs Accuracy</code> -  most of us have it set to fastest response
+** OFF: <code>Voice-enabled menus, buttons, and other controls, excluding:</code> -  this can produce parsing stalls when switching between apps and Windows.  using the exclusion list can help
+** <code>Put the microphone to sleep after N  minutes of silence</code> -  sounds like a good idea, but  Dragon's  sleep mode  has big performance problems. TBD: link to discussion -  turn microphone off/on rather than go to  sleep.
+
+* Data -  disable as much saving as possible
+** OFF: <code>Store corrections in archive</code> 
+** OFF: <code>Conserve disk space required by user profile</code> 
+** <code> Disk space  reserved for playback</code> 0 MB
+** <code>Save recorded dictation with document</code>: NEVER
+**  backing up user profile??
+***  Your choice, I find Dragon's  backup inside the user profile useless,  and do it by export/import
+** OFF: <code>Run Accuracy Tuning...</code>
+** <code>User Experience Collection</code>
+*** as a once and future software developer it hurts me to recommend disabling this
+***  but I have been grasping at straws,  disabling anything that might possibly slow down Dragon
+
+
+
+
+
+
+=== When in doubt throw your profile out ===
+
+Eventually a user profile slows down and must be thrown away and started over.
+
+The slowdown may be interactive, in response to  dictation.  It may be sporadic, occasional long stalls 5 to 50 seconds. 
+It may manifest only when changing applications or windows.
+
 
 I have found that a good proxy for when a user profile become slow for interactive use
-is when it starts taking a very long time to load, e.g. when starting Dragon or closing and opening a profile within an existing Dragon.
+is when it starts taking a long time to load, e.g. when starting Dragon or closing and opening a profile within an existing Dragon.
+It is especially convenient that I have been able to write scripts to extract such information from the Dragon.log,
+assuring myself that is not just my imagination, and possibly eventually automatically advising me that it is now time.
 
-on my current system  opening a different profile on a running Dragon takes about nine seconds. Starting Dragon from scratch with a default profile  takes 30 to 45 seconds, for a relatively well populated profile.    empty profiles are of course much faster
+On my current system  opening a different profile on a running Dragon takes about nine seconds. Starting Dragon from scratch with a default profile  takes 30 to 45 seconds, for a relatively well populated profile.    empty profiles are of course much faster
 
-overtime as I use a profile it becomes slower and slower. Both interactively, but also just plain to load and store.
+When file load times exceed one or two minutes, it's time to throw the profile out and start over again.
 
- when file load times exceed one or two minutes, it's time to throw the profile out and start over again.
+You should not be afraid of throwing out a profile and starting over.
+When I first re-started using Dragon  I might take  several hours to retrain all of my custom vocabulary.
+One of the best things I learned from other Dragon users is that 
+[[Training Custom Words is Usually Not Needed]].
 
- during the profile of me not be too expensive you don't need to retrain stuff.  TBD: see l;ink
+One develops a [[Workflow for Stepping Back Profile]]. 
+TBD:  populate the link - but  the key points are
+*  you can easily restore Dragon or KnowBrainer commands.
+* you can fairly easily restore options files like options.ini or nsuers.ini
+** NOTE:  some of my biggest performance problems arose when I did not completely  restore my most recent Dragon options. 
+* you can easily restore custom words ADDED,  by simply importing the .txt or .xml file
+*  the part that required the most work is DELETING  vocabulary words
+**  e.g. custom words that were present in the backup you are restoring that you have since deleted
+***  motivates going  all the way back to an empty custom word set
+**  e.g. standard vocabulary terms that you have deleted because  of conflicts
 
-
-
-
+There is as of yet no standard Dragon/community tool for deleting vocabulary, although R.Wilke may  be writing one.
+creating one (2021-07-26).
 
 === 5-6 second stalls saying "press delete" ===
 
