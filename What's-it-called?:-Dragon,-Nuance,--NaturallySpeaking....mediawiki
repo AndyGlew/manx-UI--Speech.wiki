@@ -1,0 +1,43 @@
+I will try to use the phrase [[Dragon speech recognition]] to refer  generically to the speech recognition products
+* that I am using to dictate this right now
+* such as are referenced by  this Wikipedia page: https://en.wikipedia.org/wiki/Dragon_NaturallySpeaking
+* 1975: originally developed by James and Janet Baker, who formed Dragon Systems
+** [[Meeting Jim Baker and learning about Dragon]]  was one of the best ISV  meetings I ever  participated in
+* Original product DragonDictate  discrete utterance speech recognition engine
+* Later Dragon NaturallySpeaking  continuous speech recognition 
+* 2000: Unfortunately purchased by a company  eventually convicted of financial fraudd 
+* 2001: Post-bankruptcy acquired by ScanSoft
+* 2005: ScanSoft  acquired Nuance and then renamed itself Nuance.
+* 2021: Microsoft  has announced that it is buying Nuance.
+
+Many people use the names "Dragon NaturallySpeaking" (DNS) 
+or simply "NaturallySpeaking" to refer to Dragon speech recognition software packages.
+
+At one time these may actually have been product names.
+However as of 2020 none of the product names are abbreviated DNS or use the term "NaturallySpeaking"  within the name.
+As of this date the actual product names include
+* Generic
+** Dragon Home
+** Dragon Professional Individual
+** Dragon Professional Group
+** WinScribe Dictation
+* Field specific
+** Dragon Legal Individual/Group
+**  Dragon Law Enforcement
+**  Dragon Medical Practice
+With flavors like mobile and anywhere and ... 
+
+There is nary a NaturallySpeaking in the list of current  Nuance Dragon speech recognition products. 
+Moreover, some experts (aka resellers) get quite shirty  if you say DNS  when they think you should be saying DPI or DPG or ...  i.e. they are quite emphatic about using the correct term.
+
+Although:  we can still see NaturallySpeaking appear in things like
+* Filenames like <code>C:\Program Files (X86)\Nuance\NaturallySpeaking 15/Program\NatSpeak.exe</code>
+*  Program and service names like Dragon NaturallySpeaking UI Automation Server
+
+Hence, my use of "Dragon speech recognition"
+
+
+However,
+
+
+
