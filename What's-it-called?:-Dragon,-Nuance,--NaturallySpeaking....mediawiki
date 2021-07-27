@@ -32,12 +32,12 @@ Moreover, some experts (aka resellers) get quite shirty  if you say DNS  when th
 
 Although:  we can still see NaturallySpeaking appear in things like
 * Filenames like <code>C:\Program Files (X86)\Nuance\NaturallySpeaking 15/Program\NatSpeak.exe</code>
-*  Program and service names like Dragon NaturallySpeaking UI Automation Server
+* Program and service names like <code>Dragon NaturallySpeaking UI Automation Server</code>
 
-Hence, my use of "Dragon speech recognition"
+And many DNS manuals still seem to be the best way to learn about  the features of DPI, DPG, and their cousins.
 
+Hence, my attempt to use "Dragon speech recognition"  as a generic term.
 
-However,
 
 
 
