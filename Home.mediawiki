@@ -46,3 +46,5 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 
 * Generically: [[Impediments to Automation for Speech Commands]]
 * Generically^2: [[Impediments to Automation]]
+
+[[WANT: Train Bad and Contrast, not just Good]]
