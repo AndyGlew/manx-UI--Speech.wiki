@@ -23,13 +23,13 @@ The book "Dragon for Dummies" says that export/import is used to transfer Dragon
 	C:\Users\USER-NAME\AppData\Local\Nuance\NS15\Users\PROFILE-NAME
 	• If Dragon were being actively developed I would expect that  eventually  copying around  the raw user profile will have problems that the exported  profile  avoids
 
-== Where "active"  Dragon user profiles live
+== Where "active"  Dragon user profiles live ==
 
 Dragon's directory of user profiles known to  DragonBar>Manage Profiles
 	• C:\Users\USER-NAME\AppData\Local\Nuance\NS15\Users
 
 Inside each user profile,  there is a current profile, and there may be a backup directory tree.  
-Searching for the options.ini files reveals some details of Dragon's profile current and backup structyure
+Searching for the options.ini files reveals some details of Dragon's profile current and backup structure
 
 * …/NS15/Users/My-Current-Profile/current/options.ini
 * …/NS15/Users/My-Current-Profile/backup/options.ini
@@ -56,6 +56,12 @@ I currently have 92 exported profiles hanging around. With names like
 	• ./BASELINE/##1=NEW-rm-DELETED+ACTIVATED=B91v0.2_EXPORTED_2021-08-13_18h08m48s_.dgn-prof-dir
 	
 As you can see I put a lot of information in the names of these exported profiles.   (Hence my dislike of Windows' ~256  character pathname limit.)
+
+I don't, by any means, expect to use all of these circa 100 exported profiles. I just tend to export them, and clean them up once in a while.
+
+I do, however, try to maintain  a consistent set of BASELINE  exported profiles.
+See [[Quickly Bring a New Dragon Profile Up-To-Date]].
+
 
 == Dragon User Profiles and (internal)  backup ==
 
