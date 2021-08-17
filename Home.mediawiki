@@ -35,8 +35,19 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 
 [[Dragon speech recognition]]
 * [[What's it called?: Dragon, Nuance,  NaturallySpeaking...]]
-* [[Training Custom Words is Usually Not Needed]]
-* [[Performance Issues with Dragon Speech Recognition]]
+* [[BKMs]], user advice and experience
+** [[Training Custom Words is Usually Not Needed]]
+** [[Performance Issues with Dragon Speech Recognition]]
+** [[Ability to Turn Microphone On and Off Easily Is Important]]
+** [[Dragon recognition modes Normal Versus Dictation Versus Command Versus Numbers Versus Spell]]
+** [[Problems Caused by Speech Recognition Errors]]
+* Wishes
+** [[Vocabulary Modes]]
+* Other
+** * [[Meeting Jim Baker and learning about Dragon]]
+
+
+
 
 [[ Speech Commands for EMACS]]
 
