@@ -41,6 +41,7 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 ** [[Ability to Turn Microphone On and Off Easily Is Important]]
 ** [[Problems Caused by Speech Recognition Errors]]
 *** [[Dragon-recognition-modes---Normal-Versus-Dictation-Versus-Command-Versus-Numbers-Versus-Spell]]
+** [[Dragon Profile Export+Import vs Backup+Restore]]
 * Wishes
 ** [[Vocabulary Modes]]
 * Other
