@@ -19,8 +19,7 @@ Dragon User Profile Export / Import gives you more control.   The exported profi
 
 The book "Dragon for Dummies" says that export/import is used to transfer Dragon user profiles between systems and users.  How To Transfer Dragon User Profiles - dummies.   This suggests that the  exported format is a little bit more portable than the format  used to store the active user profiles  themselves,  or the  backups Dragon stores within the user profile.
 * NOTE: I have NOT compared  exported profiles  to Dragon's active/current or  backup profiles
-* Lunis et al  reporting that you can simply copy around your Dragon user profile  directory  the just that there is not much nonportable stuff  in the actual Dragon profile tree
-<br/>C:\Users\USER-NAME\AppData\Local\Nuance\NS15\Users\PROFILE-NAME
+* Lunis et al  reporting that you can simply copy around your Dragon user profile  directory  the just that there is not much nonportable stuff  in the actual Dragon profile tree <br/>C:\Users\USER-NAME\AppData\Local\Nuance\NS15\Users\PROFILE-NAME
 * If Dragon were being actively developed I would expect that  eventually  copying around  the raw user profile will have problems that the exported  profile  avoids
 
 == Where "active"  Dragon user profiles live ==
