@@ -39,12 +39,12 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 ** [[Training Custom Words is Usually Not Needed]]
 ** [[Performance Issues with Dragon Speech Recognition]]
 ** [[Ability to Turn Microphone On and Off Easily Is Important]]
-** [[Dragon recognition modes Normal Versus Dictation Versus Command Versus Numbers Versus Spell]]
 ** [[Problems Caused by Speech Recognition Errors]]
+*** [[Dragon recognition modes Normal Versus Dictation Versus Command Versus Numbers Versus Spell]]
 * Wishes
 ** [[Vocabulary Modes]]
 * Other
-** * [[Meeting Jim Baker and learning about Dragon]]
+** [[Meeting Jim Baker and learning about Dragon]]
 
 
 
