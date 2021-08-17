@@ -81,7 +81,7 @@ Note:  I don't need or use all 8 of those  Dragon user profiles.
 *** Fresh profiles that I can switch to  when my primary profiles are having trouble,  e.g. when I am unsure as to whether the performance problems I'm having are due to my active profile being corrupted, microphone problems, RF Interference, and noise, …
 *** It doesn't take that long to create a completely new profile  for debugging,  but having a few around  makes it even faster.
 	
- For this write up, let me just assume that I have three Dragon user profiles of interest
+For this write up, let me just assume that I have three Dragon user profiles of interest
 
 * …/NS15/Users/My-Current-Profile
 * …/NS15/Users/Profile1
@@ -101,34 +101,30 @@ If  one of Dragon's internal backups has been created in one of those  Dragon us
 * …/NS15/Users/Profile1/backup/options.ini
 
 * C:\Users\USER-NAME <---  Windows per user directory
-	• …\AppData\Local\Nuance\NS15\Users   <---  Dragon's user profiles directory
-		○ …/NS15/Users/My-Current-Profile <--  my currently active profile
-			§ …/current <---  okayed, this is actually my active profile within my user profile directory
-				□ …/current/options.ini
-			§ …/backup <---  this is Dragon internal backup of the user profile
-				□ …/backup/options.ini
-		○ …/NS15/Users/Profile1
-			§ …/current/options.ini
-			§ …/backup/options.ini
-		○ …/NS15/Users/Profile2
-			§ …/current/options.ini
-			^^ Profile2 has not yet had a Dragon backup created, so backup/options.ini  does not exist
+** …\AppData\Local\Nuance\NS15\Users   <---  Dragon's user profiles directory
+*** …/NS15/Users/My-Current-Profile <--  my currently active profile
+**** …/current <---  okayed, this is actually my active profile within my user profile directory
+***** …/current/options.ini
+**** …/backup <---  this is Dragon internal backup of the user profile
+***** …/backup/options.ini
+***  …/NS15/Users/Profile1
+**** …/current/options.ini
+***** …/backup/options.ini
+*** …/NS15/Users/Profile2
+**** …/current/options.ini
+**** ^^ Profile2 has not yet had a Dragon backup created, so backup/options.ini  does not exist
 In addition to
-	• C:\Users\USER-NAME\AppData\Local\Nuance\NS15\Users
-		○ DRAGON-PROFILE-NAME\current
-		○ DRAGON-PROFILE-NAME\backup
-	You will also see
-		○ DRAGON-PROFILE-NAME\backup2
-	But this is not appear to be another backup
+* C:\Users\USER-NAME\AppData\Local\Nuance\NS15\Users
+** DRAGON-PROFILE-NAME\current
+**  DRAGON-PROFILE-NAME\backup
+You will also see
+** DRAGON-PROFILE-NAME\backup2
+But this does not appear to be another backup
 
 I usually only see one of these internal Dragon backup trees. I.e. at most two options.ini files, current/options.ini and backup/options.ini
 
 However… when you run the Dragonbar>Profiles>Manage User Profiles>Restore you get given several options
-	• 
+	
 So obviously there is more going on here. Like incremental backups.
 
 But in any case, I don't seem to be able to put anything useful into the Description field of these Dragon internal backups.
-
-From <https://www.knowbrainer.com/forums/forum/messagepost.cfm?postaction=reply&catid=4&threadid=35930&messid=189560&STARTPAGE=1&parentid=189560> 
-
-
