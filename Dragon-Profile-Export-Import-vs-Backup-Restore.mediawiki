@@ -1,10 +1,17 @@
+BRIEF: 
+* I recommend using Dragon user profile export/import more than backup/restore. 
+** Export/Import gives you more control, allows you to take more backups, and allows you to  record more information about what is inside a  profile exported to serve as a backup.
+* I use terms such  "Dragon's intra-profile backup" to describe DragonBar>manage Profiles>Backup, and "profile export/import backups"  for the more general case
+* However, sometimes Dragon has automatically made one of its intra-profile backups when you have not  exported a profile backup.
+**  i.e. even though Dragon's intra-profile backups suck, sometimes they save you because they are more automated
+
 == Inspired by KnowBrainer forum post(s) == 
 * Import & BackUp - What is the difference
 * From <https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35930&highlight_key=y#189560> 
 
-This question was also one of the first I asked  dune after joining the KnowBrainer forum's. (TBD: link)
+This question was also one of the first I asked soon after joining the KnowBrainer forum's. (TBD: link)
 
-== Backup/Restore vs 
+== Backup/Restore vs Export/Import ==
 
 Dragon User Profile Backup/Restore User Profile stores the backup inside your user profile folder/directory itself. That's a bit funky, as I try to explain below. You  have some control over when these profile  backups are made. Not that much over the number of such profiles. You don't get to specify a name for the backup. Because of that it can be hard to track  exactly  which backup came before or after you made a change.  
 
