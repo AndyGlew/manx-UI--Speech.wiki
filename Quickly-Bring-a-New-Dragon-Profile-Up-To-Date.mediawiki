@@ -1,10 +1,15 @@
-[[Dragon user profiles  often eventually become unusable]]: If you use Dragon long enough you are likely to see your current user profile become slow  and start exhibiting lousy  recognition accuracy. Many people say that your Dragon user profile has  probably been corrupted, e.g. by you crashing or killing Dragon while it is in the middle of saving something. I.e. Dragon does not seem to have transactional integrity :-(   Or by Dragon having bugs, such as memory leaks, that it produce corrupted user profiles.  But even when you are 100% certain that such corruption has not occurred, eventually Dragon does seem to just plain get slow.
+BRIEF: If your profile is becoming unusably slow or inaccurate, just create a new profile it doesn't take all that long. This page describes some things you can  do to make updating such a new profile faster and easier.
+
+== [[Dragon user profiles  often eventually become unusable]] ==
+If you use Dragon long enough you are likely to see your current user profile become slow  and start exhibiting lousy  recognition accuracy. Many people say that your Dragon user profile has  probably been corrupted, e.g. by you crashing or killing Dragon while it is in the middle of saving something. I.e. Dragon does not seem to have transactional integrity :-(   Or by Dragon having bugs, such as memory leaks, that it produce corrupted user profiles.  But even when you are 100% certain that such corruption has not occurred, eventually Dragon does seem to just plain get slow.
 
 BRIEF: Just create a new profile. It doesn't take all that long.
 
 Q: What  about all of the  training and learning that you have invested in your existing user profile? A: too bad.  Don't do that.  You probably don't need as much as you think.
 
 See [[Training Custom Words is Usually Not Needed]].
+
+==  what you need to update in a new profile ==
 
 But:  you probably do need to update any such new profile with certain saved information
 * any custom commands you have created
@@ -14,6 +19,8 @@ But:  you probably do need to update any such new profile with certain saved inf
 ** standard words you have deleted
 
 Managing the vocabulary changes is the only really somewhat interesting  thing
+
+Finally,  some people [[Train Dragon on a Curated Set of Documents]]. Curated being key:  [[Blindly training Dragon on documents]] such as your email and PowerPoint and PDFs can produce a really bad results.  
 
 ==  merging vocabulary changes into a new profile ==
 
