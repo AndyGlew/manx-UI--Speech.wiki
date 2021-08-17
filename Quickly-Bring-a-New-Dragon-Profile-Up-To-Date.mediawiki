@@ -1,0 +1,133 @@
+[[Dragon user profiles  often eventually become unusable]]: If you use Dragon long enough you are likely to see your current user profile become slow  and start exhibiting lousy  recognition accuracy. Many people say that your Dragon user profile has  probably been corrupted, e.g. by you crashing or killing Dragon while it is in the middle of saving something. I.e. Dragon does not seem to have transactional integrity :-(   Or by Dragon having bugs, such as memory leaks, that it produce corrupted user profiles.  But even when you are 100% certain that such corruption has not occurred, eventually Dragon does seem to just plain get slow.
+
+BRIEF: Just create a new profile. It doesn't take all that long.
+
+Q: What  about all of the  training and learning that you have invested in your existing user profile? A: too bad.  Don't do that.  You probably don't need as much as you think.
+
+See [[Training Custom Words is Usually Not Needed]].
+
+But:  you probably do need to update any such new profile with certain saved information
+* any custom commands you have created
+* Dragon options
+* vocabulary changes
+** custom words you have created
+** standard words you have deleted
+
+Managing the vocabulary changes is the only really somewhat interesting  thing
+
+==  merging vocabulary changes into a new profile ==
+
+Dragon allows you to export  custom words that you have added to a vocabulary either as a text file containing [[written\\spoken forms]]  or as an XML  file that contains more information such as spacing before and after.
+
+It is easy to import these exported custom words into a new profile.
+
+However, sometimes it is necessary to delete a word in Dragon's standard vocabulary.   Dragon does not save this information in the exported custom words files.    similarly, and probably more frequently, one will activate a standard vocabulary term that is not currently in use by Dragon.
+
+If such vocabulary changes don't get merged into a new profile, it can be a real pain.
+
+Here is my BKM:
+*  I keep a list of all standard vocabulary changes I have made -  inside  the exported custom words file
+* for each  standard vocabulary word deleted  I create a  custom word <code>written-form\\DELETED ...</code>,  where ... =  enough information to indicate exactly what was deleted
+*  similarly, for every standard vocabulary word activated I create a custom word <code>written-form\\ VOCABULARY ACTIVATED ...</code>
+
+When I  step back to a new profile I search for all of these DELETED  entries in my exported custom words file,  and delete them in the new profile.
+
+Unfortunately as of 2021-08-16  this process of deleting entries in the standard vocabulary from a list is manual,  using the vocabulary editor :-(. R.Wilke  on the KnowBrainer forum says that he has created a tool to automate deleting  a list of terms, but  AFAICT this is an interactive or GUI tool,  not suitable for  real automation, e.g. via make.  
+
+You can import all custom words was added and then delete or vice versa.
+
+Aside:
+<UL>
+I suspect that there may be correctness issues depending on the order in which things are done, e.g.
+* initially  an vocabulary: <code>word1</code>,  i.e. <code>word1\\word1</code>
+*  you add a custom word  that uses the original word in the spoken form of the new word <code>word2\\word1</code>
+** e.g. a [[disambiguating form]] like <code>word1\\word1 as in example</code>
+* and then you delete the original custom word <code>word1</code>
+But for now, I  cross my fingers and hope that this is not the case.
+</UL>
+
+=== Dealing with slow deletion  but fast addition of vocabulary entries ===
+
+If adding new custom words and deleting existing standard vocabulary terms were equivalently fast, we would probably add first and then delete. Or possibly even recapitulate the entire order  of additions and insertions, e.g. from a git version control history.
+
+But since at the moment adding words is  fast and easy (just import the  exported custom words file)
+while deleting words is slow and manual,  I suggest the following:
+
+1. start with a fresh profile
+2. delete all of the standard words you  know or think that you need deleted at this time.  manually, slowly
+3. SAVE THIS
+4. now import  the custom words you need to be added.   fast and easy.
+
+The next time you need to [[step back your Dragon profile]],
+instead of going back to a completely fresh profile
+go back to the profile  saved in step three above.
+
+This profile already has  all of the standard vocabulary terms that you needed deleted at time T0  deleted.
+Therefore you only need to delete the standard vocabulary terms that were deleted since time T0.
+
+Thus saving you work compared to going all boy back to a completely fresh profile and deleting everything from scratch.
+
+(How much work?  I currently have 192 standard vocabulary entries  DELETED.  it takes me 30 seconds to a minute to delete each standard vocabulary entry, when I'm being particularly careful.)
+
+It should be hoped that you do not often need to delete standard vocabulary entries. Therefore, you won't have to do this all that often.
+
+By doing this you establish a baseline of saved Dragon user profiles, 
+starting off with a completely fresh profile, 
+out of which more and more standard words may have been deleted.
+
+Out of each node on this baseline branch of the Dragon user profiles with progressively more deletions, there arises a sub branch that typically has more additions.
+
+NOTE:  if deleting standard vocabulary entries were as fast as adding new custom word entries to the vocabulary, this procedure would probably not be necessary.  Although IMHO version control is always desirable.
+
+
+
+
+
+==  merging your commands into a new profile ==
+== Dragon:  merging your commands into a new profile 
+For Dragon  commands this is easy: just 
+Dragonbar > Tools > Command Center > Command Browser.
+In the Command Browser: MyCommands > Import.
+
+Import the file of custom commands you have earlier exported.
+
+What if you have not earlier exported these commands?
+
+If your old profile can still be used even though slow and unreliable, you can export the commands.
+
+If not ... sorry,  I don't know, although I wish I knew of a way to recover commands from a profile that is still on disk, but which will not load.
+
+BTW:  I recommend exporting your Dragon commands as XML rather than  Dragon's proprietary .DAT format,  because with XML you can do things like seeing what has been changed using fairly standard tools. With the minor caveat that Dragon uses UTF-16 XML,  which many tools do not  handle, but which is easy to convert.
+
+===  KnowBrainer commands  ===
+KnowBrainer does not really allow you  to merge and just your change commands. But you can copy the entire MyKBCommands.xml files  around.
+
+Noting that  MyKBCommands.xml is UTF-8  XML,  many standard text and XML tools will work with this that will not work with the UTF-16 XML that Dragon uses
+
+== merging  Dragon options changes into a new profile ==
+
+Most of your Dragon options are in a text file .../current/options.ini  within your Dragon user profile tree.
+
+It is straightforward to copy that around, or, better, to version control it and merge.
+
+Caveat: this file contains  some things that you probably want to propagate or merge, and some things that you do not.
+
+For example,  you probably want to preserve your auto gain control settings,  as well as your hot key settings.
+
+But options.ini also keeps your window sizes and locations. Some will want to preserve these, but if you  change display configuration some windows  may not be placed on any active display.
+*  TBD: tools to filter options.ini for this problem
+*  for the moment,  use generic approaches to [[Dealing with Offscreen Windows]] 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
