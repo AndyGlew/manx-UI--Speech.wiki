@@ -40,7 +40,7 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 ** [[Performance Issues with Dragon Speech Recognition]]
 ** [[Ability to Turn Microphone On and Off Easily Is Important]]
 ** [[Problems Caused by Speech Recognition Errors]]
-*** [[Dragon recognition modes Normal Versus Dictation Versus Command Versus Numbers Versus Spell]]
+*** [[Dragon recognition modes:  Normal Versus Dictation Versus Command Versus Numbers Versus Spell]]
 * Wishes
 ** [[Vocabulary Modes]]
 * Other
