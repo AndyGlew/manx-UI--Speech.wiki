@@ -4,7 +4,7 @@ But there is more here the eye,  and it is a surprisingly big obstacle to users 
 
 In an ideal world  the artificial intelligence in your PC might be listening to everything you say, and might be able to find when you're talking to it versus somebody else. But we don't live in an ideal world, so we have to speak into a microphone, turning the microphone on and off. And restarting Dragon when it stalls or hangs.
 
-==  the standard basics ==
+==  Standard Basic On/Off ==
 
 Of course, if you have started using Dragon you know how to turn Dragon on and off using the button,  e.g.  when the button in the DragonBar is red/off  press it to turn green/on.  similarly in the system tray, and with the classic DragonBar.
 
@@ -137,6 +137,32 @@ My only complaint about this is if Dragon is slow in any way, e.g. processing cu
 Usually my wristband button or mouse clicks turn Dragon off quicker, apparently bypassing to have speech utterances. But even this does not always immediately.
 
 see [[speech commands should be time interleaved with other I/O - except when they should not be]]
+
+== Back to Keyboard and Buttons and Mouse ==
+
+As I say above, the usual problem with keyboard shortcuts is finding keys to use. Really problematic with Microsoft's approach where hotkeys are only a single key plus modifiers even GNU EMACS, with keyboard sequences, a problem.
+
+Nevertheless.... if you have  possible key-bindings or hotkeys available, have at them.
+
+Recently,  around September 10th 2021,   I went and gave myself a dedicated hockey to toggle the Dragon microphone on and off: however, a very nonstandard approach:
+
+I have AutoHotKey code that allows you to bind to things like long presses and double and triple clicks with optional holes of keys. I use this to get eight possible bindings out of two available  trackball buttons.
+
+So I just went  and  mapped the doubleclick binding for mouse button four and a mouse button five,  which I have as the upper left and upper right buttons on my trackball, to  Dragon microphone toggle.   toggle, for the usual reason, to minimize key-bindings consumed. 2 bindings,  because I want to make it easy to find no matter where my hands are.   the trackball buttons because they were available;  I was using them, but not for anything terribly important.
+
+binding microphone on/off to trackball double-click has been  a very good thing.   it is not as convenient as having it on my wrist, but I frequently forget to wear the wristband, leaving it in a different room. The trackball is always here.  also, while the wristband is convenient, it is somewhat uncomfortable.
+
+I am very tempted to bind microphone on/off to some of the bigger buttons on my keyboard.  E.g. triple click on the space bar.    I could similarly bind it to triple tap on my laptop touchpad,  but I very seldom use the touchpad.
+
+However, I am not yet brave enough to bind microphone on/off to  spacebar, for fear of interfering with this widely used key.
+
+As mentioned elsewhere I have Xkeys strips,  but I really don't need anymore cables on my already cluttered desktop.
+
+I am tempted by big USB  or wireless buttons.
+
+== BS  Brainstorming ==
+
+Hey, here's something that I could try: if I can find or write an app to have the Apple Watch act like a remote control,  emitting Bluetooth hotkeys, I could possibly have a "Hey Siri  turn Dragon microphone on"  shortcut that provides the voice functionality on my wrist. 
 
 
 ==  it is good to have more than one way of turning  microphone on/off ==
