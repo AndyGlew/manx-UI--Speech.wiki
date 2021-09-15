@@ -138,7 +138,7 @@ Usually my wristband button or mouse clicks turn Dragon off quicker, apparently 
 
 see [[speech commands should be time interleaved with other I/O - except when they should not be]]
 
-== Back to Keyboard and Buttons and Mouse ==
+== Multiclick -  circling back to Keyboard and Buttons and Mouse ==
 
 As I say above, the usual problem with keyboard shortcuts is finding keys to use. Really problematic with Microsoft's approach where hotkeys are only a single key plus modifiers even GNU EMACS, with keyboard sequences, a problem.
 
