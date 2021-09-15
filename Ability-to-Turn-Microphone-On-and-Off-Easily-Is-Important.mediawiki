@@ -4,7 +4,7 @@ But there is more here the eye,  and it is a surprisingly big obstacle to users 
 
 In an ideal world  the artificial intelligence in your PC might be listening to everything you say, and might be able to find when you're talking to it versus somebody else. But we don't live in an ideal world, so we have to speak into a microphone, turning the microphone on and off. And restarting Dragon when it stalls or hangs.
 
-==  Standard Basic On/Off ==
+==  Standard Dragon Microphone On/Off ==
 
 Of course, if you have started using Dragon you know how to turn Dragon on and off using the button,  e.g.  when the button in the DragonBar is red/off  press it to turn green/on.  similarly in the system tray, and with the classic DragonBar.
 
@@ -117,6 +117,11 @@ some of my friends use foot switches,  and  are happy. (I doubt that would work 
 whether you do this  by mapping to Dragon hotkeys, or invoking code that controls Dragon directly  via COM  is up to you.   the usual toggle versus absolute on/off issue.
 
 some of these devices  can be programmed in hardware to admit different key sequences. E.g. the x-key
+
+Big buttons: wired, or wireless: 
+https://www.compuphase.com/usbkey/rfbutton_en.htm.
+Some don't even need a battery, but power themselves by the actual press of the button: https://www.compuphase.com/shop/h0736yu.php
+However, at 50 to 100  British pounds each,  this is not a low-cost option.
 
 === Use the phone Luke! ===
 
