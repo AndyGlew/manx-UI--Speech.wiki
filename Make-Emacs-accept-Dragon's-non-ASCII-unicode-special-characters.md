@@ -9,3 +9,4 @@ or
 See [[Dragon-@-at-sign-=--emacs-repeat-count]] Which describes a solution
 
 Alternately, [[speech commands to enter unicode by name]]
+provide much larger set of unicode symbols
