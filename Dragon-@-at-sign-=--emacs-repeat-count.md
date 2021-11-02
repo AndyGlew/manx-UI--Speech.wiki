@@ -235,3 +235,7 @@ to avoid the mixed endian kluge and the unread kluge
 
 ** Seems odd,  since emacs depends  on stuff like this.   
 ** Compare to  emacs on Linux ...
+
+---+ See Also
+
+[[Make Emacs accept Dragon's non-ASCII unicode special characters]]
