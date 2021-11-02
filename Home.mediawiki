@@ -50,8 +50,8 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 
 
 
-[[ Speech Commands for EMACS]]
-
+[[Speech Commands for EMACS]]
+* [[Dragon @-at-sign => emacs repeat count]] --  not just  an Emacs/Dragon bug, but also in some web browsers and other apps
 
 
 [[WISH: Acronym Mode]]
