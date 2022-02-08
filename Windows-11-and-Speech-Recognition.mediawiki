@@ -5,7 +5,7 @@ Which raises the usual issue:  should you or I or ...  upgrade,  or  wait?
 2022-02-08: I (Ag) have not yet upgraded. I've been burned by issues before, and since I know I'm going to go through an update thrash in Q3'22 I might as well defer.  Therefore, I am not reporting my own knowledge, just summarizing  what I have encountered in various for a.   i.e. these are in some ways notes for myself, and  if others benefit great.
 
 This post  triggered by KnowBrainer forum article
-* Topic Title: [Windows 11 DISASTER with Dragon NaturallySpeaking](https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336)
+* Topic Title: [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336 Windows 11 DISASTER with Dragon NaturallySpeaking]
    * Topic Summary: Don't let your computer upgrade to Windows 11!
    * Created On: 02/08/2022 09:11 AM
    * OP: dawsonq
