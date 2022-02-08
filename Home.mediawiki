@@ -19,6 +19,8 @@ Obviously, discussion in the wiki, code in the repo, with the usual crap that  s
 == 2022-02-08 ==
 I am obviously not doing this very assiduously. After using Atlassian Confluence I am finding the GitHub wiki quite annoying --  And I don't like Atlassian Confluence.  But let me try again,  with a timely item. [[Windows 11 and Speech Recognition]]
 == [[Windows 11 and Speech Recognition]] ==
+Should we upgrade or wait?.   
+
 
 = [[Why the Name?]] =
 
