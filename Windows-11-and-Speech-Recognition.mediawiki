@@ -1,0 +1,47 @@
+Windows 11 was released to the general public on October 5, 2021.
+
+Which raises the usual issue:  should you or I or ...  upgrade,  or  wait?
+
+2022-02-08: I (Ag) have not yet upgraded. I've been burned by issues before, and since I know I'm going to go through an update thrash in Q3'22 I might as well defer.  Therefore, I am not reporting my own knowledge, just summarizing  what I have encountered in various for a.   i.e. these are in some ways notes for myself, and  if others benefit great.
+
+This post  triggered by KnowBrainer forum article
+* Topic Title: [Windows 11 DISASTER with Dragon NaturallySpeaking](https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336)
+   * Topic Summary: Don't let your computer upgrade to Windows 11!
+   * Created On: 02/08/2022 09:11 AM
+   * OP: dawsonq
+and the title shows the OP's (un)happiness.   Responders are not necessarily that unhappy.
+
+As always, unless there  are major problems that affect the vast majority of all applications, whether one is happy or not depends on how Windows 11 affects certain apps'  interaction with Dragon and speech recognition.   collecting notes about these things in one place is the big reason I'm  trying to  create this page.
+
+{|
+! style="text-align:left;"| App
+! Status
+! ...
+|-
+| Firefox
+| bad
+| even with proper Dragon extension
+|-
+| Google mail
+| bad
+|  even with proper Dragon extension
+|-
+| Photoshop
+| bad
+| disables the few voice commands that work
+|-
+|  advanced scripting
+| ok
+| [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336&highlight_key=y#192162 +] change  SendDragonKeys to SendKeys 
+|-
+| Explorer  main menu
+| bad
+| [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336&highlight_key=y#192164 +] fixed by [[StartAllBack]]
+|}
+
+
+
+
+You can't use any applications such as Firefox or Google mail even when you have the proper dragon extension installed. It also seems to disable the few voice commands available to use with Photoshop.
+
+Although immediately
