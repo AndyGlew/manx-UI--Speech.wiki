@@ -1,4 +1,4 @@
-Welcome to the manx-UI--Speech wiki!
+Welcome to the manx-UI--Speech wiki.
 
 I (Andy Glew, Ag) have long been threatening in places like the KnowBrainer forums  to create a wiki and GitHub repository to collect BKMs and  code stuff related to speech recognition.
 
@@ -13,6 +13,10 @@ BKMs =  Best Known Methods
 Pointers to  and discussion about more comprehensive speech packages like Dragon, KnowBrainer, DragonFly, Vocola.
 
 Obviously, discussion in the wiki, code in the repo, with the usual crap that  should be in the wiki but needs to be in the repo for stupid reasons.
+
+
+== 2022-02-08 ==
+I am obviously not doing this very assiduously. After using Atlassian Confluence I am finding the GitHub wiki quite annoying --  And I don't like Atlassian Confluence.  But let me try again,  with a timely item: [[Windows 11 and Speech Recognition]]
 
 = [[Why the Name?]] =
 
@@ -42,10 +46,17 @@ BTW,  here is the first  actual content page: [[Training Custom Words is Usually
 ** [[Problems Caused by Speech Recognition Errors]]
 *** [[Dragon-recognition-modes---Normal-Versus-Dictation-Versus-Command-Versus-Numbers-Versus-Spell]]
 ** [[Dragon Profile Export+Import vs Backup+Restore]]
+
+** Timely Items - SW upgrades, etc.
+*** [[Windows 11 and Speech Recognition]]
+
+
 * Wishes
 ** [[Vocabulary Modes]]
+
 * Other
 ** [[Meeting Jim Baker and learning about Dragon]]
+
 
 
 
