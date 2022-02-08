@@ -6,10 +6,10 @@ Which raises the usual issue:  should you or I or ...  upgrade,  or  wait?
 
 This post  triggered by KnowBrainer forum article
 * Topic Title: [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336 Windows 11 DISASTER with Dragon NaturallySpeaking]
-   * Topic Summary: Don't let your computer upgrade to Windows 11!
-   * Created On: 02/08/2022 09:11 AM
-   * OP: dawsonq
-and the title shows the OP's (un)happiness.   Responders are not necessarily that unhappy.
+** Topic Summary: Don't let your computer upgrade to Windows 11!
+** Created On: 02/08/2022 09:11 AM
+** OP: dawsonq
+and the topic title shows the OP's (un)happiness.   Responders are not necessarily that unhappy.
 
 As always, unless there  are major problems that affect the vast majority of all applications, whether one is happy or not depends on how Windows 11 affects certain apps'  interaction with Dragon and speech recognition.   collecting notes about these things in one place is the big reason I'm  trying to  create this page.
 
