@@ -15,8 +15,10 @@ Pointers to  and discussion about more comprehensive speech packages like Dragon
 Obviously, discussion in the wiki, code in the repo, with the usual crap that  should be in the wiki but needs to be in the repo for stupid reasons.
 
 
+= Most Recent =
 == 2022-02-08 ==
-I am obviously not doing this very assiduously. After using Atlassian Confluence I am finding the GitHub wiki quite annoying --  And I don't like Atlassian Confluence.  But let me try again,  with a timely item: [[Windows 11 and Speech Recognition]]
+I am obviously not doing this very assiduously. After using Atlassian Confluence I am finding the GitHub wiki quite annoying --  And I don't like Atlassian Confluence.  But let me try again,  with a timely item. [[Windows 11 and Speech Recognition]]
+== [[Windows 11 and Speech Recognition]] ==
 
 = [[Why the Name?]] =
 
