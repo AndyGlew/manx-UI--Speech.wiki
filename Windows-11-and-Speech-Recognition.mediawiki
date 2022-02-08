@@ -43,5 +43,9 @@ TBD: Should I link to the user who made the comment about Windows 11?  Sometimes
 
 Dang! I am less than one post into this topic,  and I am already  frustrated by the GitHub wiki.  
 
-[https://www.knowbrainer.com/forums/forum/searchresults.cfm?requesttimeout=500 ggg]
+TBD: I would just link to  searching the KnowBrainer forum for "Windows 11", but  it does not seem to accept URLs  with the search keywords.
+
+In any case, searching for "Windows 11" on [https://www.knowbrainer.com/forums/forum/search.cfm KnowBrainer search]  is a start.  But too many hits,   hence the desire to summarize as here.
+
+
 
