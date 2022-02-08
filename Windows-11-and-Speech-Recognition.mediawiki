@@ -39,9 +39,4 @@ As always, unless there  are major problems that affect the vast majority of all
 | [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=36336&highlight_key=y#192164 +] fixed by [[StartAllBack]]
 |}
 
-
-
-
-You can't use any applications such as Firefox or Google mail even when you have the proper dragon extension installed. It also seems to disable the few voice commands available to use with Photoshop.
-
-Although immediately
+TBD: Should I link to the user who made the comment about Windows 11?  Sometimes that matters because I know some users have usage models more similar to mine than others.  For now, deferring, since linking things in the [[GitHub wiki is a pain]].
