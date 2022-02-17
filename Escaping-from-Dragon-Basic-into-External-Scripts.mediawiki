@@ -4,9 +4,7 @@ From KnowBrainer forum thread:
 
 
 
-I was going to let this pass, since the OP seemed to be mostly interested in editing Dragon Basic scripting externally in a text editor, Edgar showing how to include Dragon Basic via '#Uses, but since Edgar and others mentioned AutoHotKey, I might as well chime in:
-
-
+I was going to let this pass, since the OP seemed to be mostly interested in editing Dragon Basic scripting externally in a text editor, Edgar showing how to include Dragon Basic via '#Uses, but since Edgar and others mentioned AutoHotKey, I might as well chime in.
 
 
 Sorry for the formatting, I wish I could copy/paste formatted text easily between OneNote and this browser, and GitHub, and ... 
