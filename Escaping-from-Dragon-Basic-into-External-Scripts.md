@@ -1,5 +1,6 @@
-
-KB forum thread- scripting outside Dragon basic
+[[Escaping from Dragon Basic into External Scripts]]
+* [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=12&threadid=36357 How to execute Dragon commands based on list name?]
+* https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=12&threadid=36357
 
 
 
