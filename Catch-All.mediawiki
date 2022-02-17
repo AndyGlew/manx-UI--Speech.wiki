@@ -13,6 +13,10 @@ But I will often just create a link then click on it. Easy enough, and does make
 
 The following are pointers to particular KnowBrainer forum threads that I found particularly useful.  however, because threaded discussions meander, and it is  often inefficient to have to read the entire thread to attract the best nuggets, I hope to be able to do so in wiki pages eventually.  until then, links to the threads.
 
+[[Escaping from Dragon Basic into External Scripts]]
+* [How to execute Dragon commands based on list name?](https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=12&threadid=36357)
+* https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=12&threadid=36357
+
 Switching between multiple languages
 * https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35837
 * single language e.g. French/German/Dutch/Spanish/Italian all come with English
