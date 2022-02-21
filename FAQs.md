@@ -19,11 +19,16 @@ And some  lower priority FAQ  items:
 
 * [[Dragon dropping ... words ...]]
 
+* [[Dragon doubling/dropping keystrokes]]
+   *  long-standing bug, MDL  has investigated, often  SendKeys vs SendDragonKeys vs ...
+
 * [[Magic Software that improves Dragon Accuracy]]
    * [[Nvidia Broadcast / ML based Noise filtering]]
        * TBD: I (Ag)  depend on this. TBD link
    * [[Virtual Audio Cable  signal processing]]
        * TBD:  I know nothing about this, just noticed it as I was scrolling through  article headings.  TBD: link
+
+* [[Backup and version control for Dragon stuff]]
 
 
 
