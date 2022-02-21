@@ -22,6 +22,8 @@ And some  lower priority FAQ  items:
 * [[Dragon doubling/dropping keystrokes]]
    *  long-standing bug, MDL  has investigated, often  SendKeys vs SendDragonKeys vs ...
 
+* [[Dragon sends unexpected control characters for ASCII characters like @]]
+
 * [[Magic Software that improves Dragon Accuracy]]
    * [[Nvidia Broadcast / ML based Noise filtering]]
        * TBD: I (Ag)  depend on this. TBD link
