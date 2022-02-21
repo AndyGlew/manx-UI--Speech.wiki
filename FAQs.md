@@ -32,6 +32,10 @@ And some  lower priority FAQ  items:
 
 * [[Backup and version control for Dragon stuff]]
 
+* [[How to kill Dragon]]
+
+
+
 
 
 
