@@ -8,3 +8,6 @@
 ...  most of my Dragon lockups appear to occur whenever I switch between tabs and applications ...
 
 
+[Hypotheses about profile corruption --  language model/transition graph loops?](https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=34890&highlight_key=y)
+
+
