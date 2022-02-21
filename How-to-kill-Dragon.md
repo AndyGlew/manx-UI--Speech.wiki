@@ -5,18 +5,17 @@ SpeechStart+ provides a "restart Dragon"  command that many find useful. Some of
 Many find the following batch file usefu:
 
 
-`
-taskkill /IM dgnria_nmhost.exe /F /T
-taskkill /IM nsbrowse.exe /F /T
-taskkill /IM dragonbar.exe /F /T
-taskkill /IM dgnuiasvr.exe /F /T
-taskkill /IM dgnuiasvr_x64.exe /F /T
-taskkill /IM formfiller.exe /F /T
-taskkill /IM natspeak.exe /F /T
-taskkill /IM KBProcHandler.exe /F /T
-taskkill /IM KBPro.exe /F /T
-taskkill /IM pcbvWndProc1928.exe /F /T
-taskkill /IM ProcHandler.exe /F /T
+    taskkill /IM dgnria_nmhost.exe /F /T
+    taskkill /IM nsbrowse.exe /F /T
+    taskkill /IM dragonbar.exe /F /T
+    taskkill /IM dgnuiasvr.exe /F /T
+    taskkill /IM dgnuiasvr_x64.exe /F /T
+    taskkill /IM formfiller.exe /F /T
+    taskkill /IM natspeak.exe /F /T
+    taskkill /IM KBProcHandler.exe /F /T
+    taskkill /IM KBPro.exe /F /T
+    taskkill /IM pcbvWndProc1928.exe /F /T
+    taskkill /IM ProcHandler.exe /F /T
 `
 
 I had some FUD about possibly corrupting Dragon data structures by killing it arbitrary points in time.
