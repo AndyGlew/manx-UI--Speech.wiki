@@ -12,7 +12,51 @@ This often happens for new users.
 This wiki page will  hopefully  help others avoid these problems more quickly.
 
 
-==
+## The usual suspects
+
+### Corrupt User Profile - Probably not, but create a new one anyway
+
+KnowBrainer forum users will nearly always tell the new user reporting such problems that there profile is probably corrupt and that they should be created from scratch. 
+
+While this is often not the case,  it is also a fairly good idea to  be able to rebuild a user profile from scratch at the drop of a hat. It should not take very long. You should not be doing lots of training that would make it take long. 
+
+## Slowness caused by Dragon saving stuff
+
+Widely recommended to disable the following
+
+ DragonBar > Options > Data
+* [ ]  store corrections and archive
+* [ ]  conserve disk space required by user profile
+*  disk space  reserved for playback - Set to a small number, e.g. 100 MB
+*  save recorded dictation with document [Never]
+
+Do not run accuracy tuning
+
+## Speed vs Accuracy
+
+Widely recommended, set the slider on  DragonBar >  options >  speed verses accuracy to fastest response
+
+##  Dragon "go to sleep" --> stalls
+
+Widely recommended to avoid using Dragon's  GoToSleep command.
+
+Why? Dragon must actually be continually listening to the microphone for the wake up command. And apparently that queue of inputs gets big and causes stalls.
+
+It is better to say "microphone off" than "go to sleep"
+
+The option Dragon bar >options >miscellaneous >put the microphone to sleep after ??  minutes of silence often causes problems.
+*  some recommend Setting this value to  the maximum, 120 minutes -  but even this causes problems
+
+Various add-ons...  
+
+E.g. I (Ag)  have an AutoHotKey script that turns microphone off when it sees that it  has gone to sleep.
+
+Some report that using a PTT  press to talk switch is much better. Unfortunately not all of us have that ability
+
+But in any case: avoid using Dragon's go to sleep feature
+
+
+
 
 
 ## Many Hangs Occur When Dragon Gathers Vocabulary on Application & Window Switches
@@ -89,5 +133,17 @@ I am not 100% sure, but I think that the HTML Dragon setting seems to apply to T
 I wish that there was selectivity, that I could enable or white list HTML parsing only for certain applications and windows and webpages within the HTML-based applications.
 
 It would be nice, it might be possible, that the "voice-enabled menus buttons and other controls excluding" list might interact with the HTML support. It would be nice if you could voice-enabled menus etc. and enable HTML, but where adding Thunderbird to the excluding list might excluded from the HTML support.
+
+
+## Hangs in Commands
+
+When a dragon Advanced Scripting command hangs, it sometimes hangs all of Dragon unrecoverably.
+
+ you can often find out which command is causing this problem.
+
+ furthermore, you can design  many such commands to be asynchronous -  i.e. returning to Dragon before the command is actually finished.
+
+( One nice feature of my AutoHotKey scripts is that often the next invocation of the same command will cancel the existing installed  instance. But not always)
+
 
 
