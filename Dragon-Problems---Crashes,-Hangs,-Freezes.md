@@ -15,7 +15,7 @@ This wiki page will  hopefully  help others avoid these problems more quickly.
 ==
 
 
-== Many Hangs Occurs When Dragon gathers vocabulary on application switches ==
+## Many Hangs Occur When Dragon Gathers Vocabulary on Application & Window Switches
 
 It took me (Ag) a very long time to figure out that many of my stability problems with Dragon occurred
 * when I switched between applications
