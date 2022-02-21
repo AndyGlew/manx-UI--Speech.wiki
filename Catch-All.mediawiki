@@ -66,3 +66,5 @@ Dragon Professional Individual For Dummies  5th Edition, Stephanie Diamond. $23.
 == BKMs (Best Known Methods) ==
 
 [[Ability to Turn Microphone On and Off Easily Is Important]]
+
+[[Dragon Problems - Crashes, Hangs, Freezes]]
