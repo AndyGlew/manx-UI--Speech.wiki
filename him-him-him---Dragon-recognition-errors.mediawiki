@@ -9,7 +9,7 @@ Apparently or almost spontaneously,
 
 Obviously, if you can recognize  and control the sound source that is causing this "him him him" errors, that's good place to start.
 
-## Some microphones  can be adjusted
+== Some microphones  can be adjusted ==
 * e.g. omnidirectional verses unidirectional pickup patterns
 * e.g. microphone sensitivity/gain
 * e.g. ANC (Active Noise Cancellation)  may be turned on or off 
@@ -22,7 +22,7 @@ For that matter you can adjust other parts of the sound-speech  system.
 
 
 
-## Some keyboard  clicks can be adjusted
+== Some keyboard  clicks can be adjusted ==
 * HERESY! many of us like  clicky mechanical keyboards that inherently make their noise
 * But in some systems the audio feedback is  controlled by or provided by software
   *  e.g. iPhone > Settings > "keyboard clicks"
@@ -36,11 +36,11 @@ For that matter you can adjust other parts of the sound-speech  system.
 
 You might as well check that you have not left such features on by accident. ...  It is a bit of a pain to do since they can be in several different places.  A quick 1st test would be to  check to see if the sound is emitted when the keyboard is pressed of the system is powered down. If  so you probably have a real mechanical click keyboard. If not then there is probably  software somewhere that is producing your clicks. And those clicks are possibly interfering with your speech recognition.
 
-##  Test for Interference
+==  Test for Noise or Interference ==
 
 e.g. try dictating a few words into DragonPad followed by playing them back, listening for noise or interference. If you hear noise free playback are likely dealing with environmental noise (unless of course you are  breathing on your windscreen).
 
-## Microphone Windscreen and Pop filters
+== Microphone Windscreen and Pop filters ==
 
 A good microphone probably  comes with 
 a [windscreen or windshield](https://en.wikipedia.org/wiki/Microphone#Windscreens).
@@ -65,6 +65,24 @@ Most windscreens are just plain foam.  Various densities.  I have seen no report
 Fur -  supposedly better for high wind  situations, e.g.  outside interviews, but I've seen no reports of value for speech recognition.
 
 Most  windscreens are symmetric.   I have used asymmetric windscreens on phone headsets. e.g.  with solid plastic on the distant side, but have  seen no reports of value for speech recognition.
+
+== Magic Software ==
+
+=== Nvidia RTX Voice / Nvidia Broadcast noise filtering software ===
+
+ANECEDOTE: KB form experts had me plugging and unplugging devices,  moving wires around, switching from wired to wireless and back again, making recordings and posting them, ...  and perhaps EVENTUALLY I might've found a fix  that way, but ...  installing Nvidia RTX Voice / Nvidia Broadcast solved the problem once and for all.
+
+If you have the appropriate GPU,  I highly recommend using it.
+
+KnowBrainer forum thread: https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=6&threadid=34359&highlight_key=y&keyword1=Nvidia%20RTX
+
+Nvidia link: https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/
+
+Note that this software was originally called "Nvidia RTX Voice",  and is now called "Nvidia Broadcast".   in addition to filtering  sound input, it can also filter sound output, and video  input/output -  although I have occasionally taken to disabling anything except filtering sound input in the interest of  minimizing load and PC/GPU overheating.
+
+Its published requirements are for an NVIDIA GeForce RTX 2060, Quadro RTX 3000, TITAN RTX or higher.  However, the original release could be patched to run on older GPUs, such as my old MX GPU,  and you can probably  ask around for that older release.
+
+
 
 
 
