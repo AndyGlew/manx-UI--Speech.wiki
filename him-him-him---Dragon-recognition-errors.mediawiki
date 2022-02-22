@@ -9,6 +9,9 @@ Apparently or almost spontaneously,
 
 Obviously, if you can recognize  and control the sound source that is causing this "him him him" errors, that's good place to start.
 
+= H1 =
+= H1 =
+
 == Some microphones  can be adjusted ==
 * e.g. omnidirectional verses unidirectional pickup patterns
 * e.g. microphone sensitivity/gain
@@ -84,7 +87,7 @@ Its published requirements are for an NVIDIA GeForce RTX 2060, Quadro RTX 3000, 
 
 === ? Virtual Audio Cable ? ===
 
- I (Ag) have no experience with this software but there is a recommendation
+I (Ag) have no experience with this software but there is a recommendation
 
 [https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=16905&highlight_key=y&keyword1=Virtual%20audio%20cable  Crazy Improvement of DNS Accuracy/Sound Quality (Attention, Only for PC Nerds and Audio Geeks) -  07/31/2013]
 
