@@ -1,3 +1,5 @@
+#FAQ #noise
+
 = him him him => noise =
 
 There are quite a few reports of Dragon  receiving words like "him him him" in dictation.    
@@ -26,7 +28,39 @@ For that matter you can adjust other parts of the sound-speech  system.
 ** file .../options.ini > [Options] Enable Automatic Gain Control=0
 ** ANECDOTE: I was once using Dragon near the ocean with windows open and AGC=1. As the wind noise got louder gain was increased, and then when the wind  quieted down I got "him him him"  problems until I remembered to disable gain control.
 
+== Microphone Envy ==
 
+Many microphones are suitable for playing sound or videoconferencing or playing games. 
+As Lunis on the KnowBrainer forum will repeatedly tell us, this is not the same as speech recognition.
+
+TBD:  link to Lunis et al.'s pages on microphone recommendations which change all the time
+
+Note: this is not just a question of cost.  Some very expensive audio file music  headsets are not very good for speech recognition.
+
+== USB, Soundcard, RF and Dongle Envy ==
+
+I had a bit of trouble believing it, but Lunis was right:  the USB sound cards inside the PCs are simply not good enough for speech recognition.  Ditto Bluetooth wireless headsets.  Even if your  laptop has Bluetooth builtin, you may be well advised to get a dongle for better  wireless sound. Such dongle's are not always Bluetooth either.
+
+Careful: external dongle's have a habit of breaking in laptops that get moved around
+
+==  Test for Noise or Interference ==
+
+e.g. try dictating a few words into DragonPad followed by playing them back, listening for noise or interference. If you hear noise free playback are likely dealing with environmental noise (unless of course you are  breathing on your windscreen).
+
+===  Vibration Isolation ===
+
+Try perching a desktop microphone on a piece of fixed foam...
+
+===  electrical ===
+
+Try plugging into different USB outlets.
+
+ANECDOTE:  my USB wireless dongle works when plugged into the laptop main body, but not when plugged into the docking station.
+
+
+== Mic and Speaker Positions ==
+
+ANECDOTE:  I sometimes use display speakers while videoconferencing. When I switched back to speech recognition these often produce  errors, that go away when I switch back to using earphone speakers.
 
 == Some keyboard  clicks can be adjusted ==
 * HERESY! many of us like  clicky mechanical keyboards that inherently make their noise
@@ -42,9 +76,6 @@ For that matter you can adjust other parts of the sound-speech  system.
 
 You might as well check that you have not left such features on by accident. ...  It is a bit of a pain to do since they can be in several different places.  A quick 1st test would be to  check to see if the sound is emitted when the keyboard is pressed of the system is powered down. If  so you probably have a real mechanical click keyboard. If not then there is probably  software somewhere that is producing your clicks. And those clicks are possibly interfering with your speech recognition.
 
-==  Test for Noise or Interference ==
-
-e.g. try dictating a few words into DragonPad followed by playing them back, listening for noise or interference. If you hear noise free playback are likely dealing with environmental noise (unless of course you are  breathing on your windscreen).
 
 == Microphone Windscreen and Pop filters ==
 
