@@ -15,7 +15,7 @@ Heck, it often happens for long-standing users as well
 
 This wiki page will  hopefully  help others avoid these problems more quickly.
 
-
+= foo = 
 = The usual suspects =
 
 == Corrupt User Profile - often not, but create a new one anyway ==
