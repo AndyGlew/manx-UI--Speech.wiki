@@ -1,4 +1,4 @@
-\#FAQ
+Tags: #FAQ #Dragon #problems  #performance
 
 Many, many, many users report problems with  Dragon and related tools crashing, hanging, freezing, etc. Sometimes this is in pure vanilla Dragon installations. Sometimes it is with add-on packages like KnowBrainer. While sometimes the problems may be specifically related to the add-on packages.
 
