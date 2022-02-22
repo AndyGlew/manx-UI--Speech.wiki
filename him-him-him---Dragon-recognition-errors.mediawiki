@@ -16,23 +16,23 @@ Obviously, if you can recognize  and control the sound source that is causing th
 
 For that matter you can adjust other parts of the sound-speech  system.
 * Recommended: DISABLE Dragon  automatic gain control, 
-    * DragonBar  > Microphone >Choose a microphone > Automatically adjust microphone level if I speak
-    * file .../options.ini > [Options] Enable Automatic Gain Control=0
-    * ANECDOTE: I was once using Dragon near the ocean with windows open and AGC=1. As the wind noise got louder gain was increased, and then when the wind  quieted down I got "him him him"  problems until I remembered to disable gain control.
+** DragonBar  > Microphone >Choose a microphone > Automatically adjust microphone level if I speak
+** file .../options.ini > [Options] Enable Automatic Gain Control=0
+** ANECDOTE: I was once using Dragon near the ocean with windows open and AGC=1. As the wind noise got louder gain was increased, and then when the wind  quieted down I got "him him him"  problems until I remembered to disable gain control.
 
 
 
 == Some keyboard  clicks can be adjusted ==
 * HERESY! many of us like  clicky mechanical keyboards that inherently make their noise
 * But in some systems the audio feedback is  controlled by or provided by software
-  *  e.g. iPhone > Settings > "keyboard clicks"
-  * e.g. Windows > Settings > Typing > Touch keyboard > Play key sounds as I type 
-  * e.g. Windows 10 >  Settings > Use Toggle Keys >  Play a sound whenever you press CapsLock, NumLock, or ScrollLock
-  * Apparently older systems have an option "Beat when keys are pressed or accepted".
+**  e.g. iPhone > Settings > "keyboard clicks"
+** e.g. Windows > Settings > Typing > Touch keyboard > Play key sounds as I type 
+** e.g. Windows 10 >  Settings > Use Toggle Keys >  Play a sound whenever you press CapsLock, NumLock, or ScrollLock
+** Apparently older systems have an option "Beat when keys are pressed or accepted".
 * AFAIK  standard Windows does not (now) provide such audio click feedback for external mechanical keyboards
-  * But there are several  vendor provided systems that have this sort of sound, such as the Lenovo Yoga Halo keyboard
-  * As well as  freeware (and malware) keyboard devices that provide this feature - like mechvibes
-    * NOTE: I am not recommending mechvibes or any other such software.  I cannot vouch for it. All I can say that I found it by googling When I was looking for an example.
+** But there are several  vendor provided systems that have this sort of sound, such as the Lenovo Yoga Halo keyboard
+** As well as  freeware (and malware) keyboard devices that provide this feature - like mechvibes
+** NOTE: I am not recommending mechvibes or any other such software.  I cannot vouch for it. All I can say that I found it by googling When I was looking for an example.
 
 You might as well check that you have not left such features on by accident. ...  It is a bit of a pain to do since they can be in several different places.  A quick 1st test would be to  check to see if the sound is emitted when the keyboard is pressed of the system is powered down. If  so you probably have a real mechanical click keyboard. If not then there is probably  software somewhere that is producing your clicks. And those clicks are possibly interfering with your speech recognition.
 
@@ -82,7 +82,11 @@ Note that this software was originally called "Nvidia RTX Voice",  and is now ca
 
 Its published requirements are for an NVIDIA GeForce RTX 2060, Quadro RTX 3000, TITAN RTX or higher.  However, the original release could be patched to run on older GPUs, such as my old MX GPU,  and you can probably  ask around for that older release.
 
+=== ? Virtual Audio Cable ? ===
 
+ I (Ag) have no experience with this software but there is a recommendation
+
+[https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=16905&highlight_key=y&keyword1=Virtual%20audio%20cable  Crazy Improvement of DNS Accuracy/Sound Quality (Attention, Only for PC Nerds and Audio Geeks) -  07/31/2013]
 
 
 
