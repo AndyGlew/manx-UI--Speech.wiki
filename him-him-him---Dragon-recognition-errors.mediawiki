@@ -10,7 +10,7 @@ Apparently or almost spontaneously,
 Obviously, if you can recognize  and control the sound source that is causing this "him him him" errors, that's good place to start.
 
 = H1 =
-= H1 =
+
 
 == Some microphones  can be adjusted ==
 * e.g. omnidirectional verses unidirectional pickup patterns
