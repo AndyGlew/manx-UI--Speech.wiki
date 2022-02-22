@@ -7,20 +7,24 @@ TBD: [[Collection of Reports of Dragon/KnowBrainer etc. crashes hangs and freeze
 This often happens for new users. 
 * It is quite annoying that many longtime users will say "I can't see the problem,  it must be you, your  profile must be corrupt, re-create your profile,  reinstall from scratch...".   
 *  I was 1 of these new users  who reported many such problems
+
+Heck, it often happens for long-standing users as well
+
 *  undoubtedly over time one learns not to do things that have caused such problems,  whether consciously or unconsciously.
+
 
 This wiki page will  hopefully  help others avoid these problems more quickly.
 
 
-## The usual suspects
+= The usual suspects =
 
-### Corrupt User Profile - Probably not, but create a new one anyway
+== Corrupt User Profile - often not, but create a new one anyway ==
 
 KnowBrainer forum users will nearly always tell the new user reporting such problems that there profile is probably corrupt and that they should be created from scratch. 
 
 While this is often not the case,  it is also a fairly good idea to  be able to rebuild a user profile from scratch at the drop of a hat. It should not take very long. You should not be doing lots of training that would make it take long. 
 
-## Slowness caused by Dragon saving stuff
+== Slowness caused by Dragon saving stuff ==
 
 Widely recommended to disable the following
 
@@ -32,11 +36,11 @@ Widely recommended to disable the following
 
 Do not run accuracy tuning
 
-## Speed vs Accuracy
+== Speed vs Accuracy ==
 
 Widely recommended, set the slider on  DragonBar >  options >  speed verses accuracy to fastest response
 
-##  Dragon "go to sleep" --> stalls
+==  Dragon "go to sleep" --> stalls ==
 
 Widely recommended to avoid using Dragon's  GoToSleep command.
 
@@ -47,7 +51,7 @@ It is better to say "microphone off" than "go to sleep"
 The option Dragon bar >options >miscellaneous >put the microphone to sleep after ??  minutes of silence often causes problems.
 *  some recommend Setting this value to  the maximum, 120 minutes -  but even this causes problems
 
-Various add-ons...  
+Various  extended workarounds for the go to sleep problem.
 
 E.g. I (Ag)  have an AutoHotKey script that turns microphone off when it sees that it  has gone to sleep.
 
@@ -59,7 +63,7 @@ But in any case: avoid using Dragon's go to sleep feature
 
 
 
-## Many Hangs Occur When Dragon Gathers Vocabulary on Application & Window Switches
+= Many Hangs Occur When Dragon Gathers Vocabulary on Application & Window Switches =
 
 It took me (Ag) a very long time to figure out that many of my stability problems with Dragon occurred
 * when I switched between applications
@@ -87,7 +91,7 @@ DragonBar > Options
  ^^ which I have again not enabled
 
 
----+ more details
+=== more details ===
 
 Basically, I went and disabled everything that sounded like it might possibly affect performance. And then only added back if I found that Dragon functionality was dramatically reduced.
 
@@ -111,9 +115,8 @@ In the "More commands" dialogue I have everything disabled
 * [ ] ** Voice-enable menus, buttons, and other controls, excluding
   ^^ at the moment I disable all of these menus buttons and other controls, i.e. I have no excluding list, but I am considering re-enabling it and then adding applications as I encounter problems
 
----
 
-Disabling HTML support had the biggest effect.
+=== Disabling HTML support had the biggest effect. ===
 
 I was not at all sure that the stuff on the ...> Miscellaneous option tab/pane mattered, but a quick Google found me the following on the Nuance Dragon FAQ:
 
@@ -122,7 +125,6 @@ https://www.nuance.com/products/help/dragon15/dragon-for-pc/enx/dpg-cp/Content/C
 Turning off voice-enabling for menus, buttons, and other controls
 
 Dragon allows users to navigate menus, click buttons, or work with other screen elements by voice. If you don't use this feature, you can disable it to help improve Dragon's speed.
-
 
 ---
 
@@ -135,7 +137,7 @@ I wish that there was selectivity, that I could enable or white list HTML parsin
 It would be nice, it might be possible, that the "voice-enabled menus buttons and other controls excluding" list might interact with the HTML support. It would be nice if you could voice-enabled menus etc. and enable HTML, but where adding Thunderbird to the excluding list might excluded from the HTML support.
 
 
-## Hangs in Commands
+== Hangs in Commands ==
 
 When a dragon Advanced Scripting command hangs, it sometimes hangs all of Dragon unrecoverably.
 
@@ -144,6 +146,42 @@ When a dragon Advanced Scripting command hangs, it sometimes hangs all of Dragon
  furthermore, you can design  many such commands to be asynchronous -  i.e. returning to Dragon before the command is actually finished.
 
 ( One nice feature of my AutoHotKey scripts is that often the next invocation of the same command will cancel the existing installed  instance. But not always)
+
+== Interactions between Concurrent Apps and Add-Ons and ... ==
+
+There is much anecdotal evidence, many of us suspect, that  some of the Dragon problems are caused by interactions between Dragon, Dragon add-ons, and other apps.
+
+For example  [https://github.com/AndyGlew/manx-UI--Speech/wiki/Collection-of-Reports-of-Dragon-KnowBrainer-etc.-crashes-hangs-and-freezes#DPI-Outlook-Word-interaction-freezes DPI-Outlook-Word-interaction-freezes]
+reports  problems that seem to occur if both Outlook and Microsoft Word are in memory at the same time.
+[I believe with the Dragon helper add-ons for these applications.]
+Problems that do not occur  in other apps  until they have occurred at least once with Dragon/Outlook/Word.
+
+One correspondent said that Dragon problems became much worse when Dragon started putting command processing in a separate thread, rather than running synchronously. (TBD: link to post or email.)
+
+Anecdote: I (Ag)  was repeatedly frustrated by Dragon until I disable as much else operating the same time:
+* I disabled HTML parsing as suggested above
+* I disabled  parsing of menus as  suggested above
+* I disabled Dragon add-ons that I really liked, like SpeechStart+
+* I stopped using KnowBrainer
+**  instead using my own Dragon AutoHotKey command  system that has no persistence
+Disabling everything above got me to a good place,  and I have so far only re-enabled DragonCapture (which AFAIK  does not run as a separate task/process).
+
+Note:  I am not saying  that KnowBrainer or SpeechStart+ are responsible for any problems.   All I am saying is that things got better when I disabled is much as possible including KnowBrainer and SpeechStart+.   I would actually quite like to reenable SpeechStart+ to get "RESTART DRAGON" and "MICROPHONE ON"   non-Dragon voice  command functionality,  although I have  made up for that lack by AutoHotKey menu and multi-click bindings to accomplish the same thing. Not quite as pleasant as SpeechStart+,  but good enough for my purposes.
+
+Several  experienced/expert users and consultants on the KnowBrainer forum say that this is only to be understood, that Windows is complicated, and that  deadlocks and livelocks as a result of resource contention are only to be expected.  They recommend ensuring copious free  resources, and doing things like minimizing the number of open applications and windows - e.g. minimizing the number of Google Chrome tabs, since each Google Chrome tab lives in a separate process for security isolation, and hence consumes more resources.   While they may very well be Correct,  and such user paranoid avoidance may be necessary on Windows, I think it is a very sad commentary.
+
+It is unclear if these problems are  deadlocks or live locks,  as a result of fungible resource contention, or as a result of contention for synchronization objects like file locks.
+*  On several occasions I have tried to debug my way through some of the hang/freeze scenarios,  e.g. using information reported by sysinternals tools  and system debuggers,
+**  but in the few places where I have been successful it has usually been a command hang
+
+
+My (Ag) bottom line: 
+*  I have had better luck minimizing the number of concurrent apps and plug-ins related to Dragon
+*  then I have  trying to change my usage patterns  and do things like minimize the number of windows I have open.
+My usage patterns  predate my 21st century returned to using Dragon.
+I would rather adapt Dragon to my usage patterns than regress my usage patterns in order to use Dragon.
+
+Others may differ, but there seems to be widespread agreement that minimizing the amount of concurrency in your system can help  avoid Dragon problems
 
 
 
