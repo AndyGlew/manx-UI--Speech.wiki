@@ -44,5 +44,5 @@ catid=4&threadid=35484&highlight_key=y)
 [Microsoft level 1 & 2 technicians unable to fix DPI related problem -- Topic Summary: Problem been escalated to level III -- 12/24/2020](https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35242&highlight_key=y&keyword1=harpalus%20Outlook)
 (https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35576&highlight_key=y): "If Outlook was open and I was working in another application freezes would occur. if Outlook was not open freezes did not occur Until I had my computer open for some time and had experience freezes when Outlook was in memory. ...  I had to reinstall Windows from scratch. That fixed the freezing problems.  Outlook complained the Dragon add-in slowed startup. ... [User tries to avoid having both outlook and word in memory at the same time] ... [ user reports that presenting PC from sleeping or  hibernating seems to help] ... [new profile  helps] ...
 
-[[#DPI-Outlook-Word-interaction-freezes]]
+[[#DPI-Outlook-Word-interaction-freezes|foo]]
 
