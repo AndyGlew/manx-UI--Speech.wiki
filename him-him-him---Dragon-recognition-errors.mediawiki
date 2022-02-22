@@ -1,3 +1,5 @@
+= him him him => noise =
+
 There are quite a few reports of Dragon  receiving words like "him him him" in dictation.    
 
 Apparently or almost spontaneously,
@@ -7,9 +9,10 @@ Apparently or almost spontaneously,
 * e.g. when HVAC heating or cooling fans turn on or off
 * possibly also electronic interference
 
+= Fixing him him ==
+
 Obviously, if you can recognize  and control the sound source that is causing this "him him him" errors, that's good place to start.
 
-= H1 =
 
 
 == Some microphones  can be adjusted ==
