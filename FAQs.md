@@ -24,6 +24,8 @@ And some  lower priority FAQ  items:
 
 * [[Dragon sends unexpected control characters for ASCII characters like @]]
 
+* [[him him him - Dragon recognition errors]]
+
 * [[Magic Software that improves Dragon Accuracy]]
    * [[Nvidia Broadcast / ML based Noise filtering]]
        * TBD: I (Ag)  depend on this. TBD link
