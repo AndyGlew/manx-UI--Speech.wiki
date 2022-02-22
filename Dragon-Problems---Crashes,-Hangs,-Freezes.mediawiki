@@ -1,4 +1,4 @@
-Tags: #FAQ #Dragon #problems  #performance
+Tags: #FAQ #Dragon #problems #performance
 
 Many, many, many users report problems with  Dragon and related tools crashing, hanging, freezing, etc. Sometimes this is in pure vanilla Dragon installations. Sometimes it is with add-on packages like KnowBrainer. While sometimes the problems may be specifically related to the add-on packages.
 
@@ -9,13 +9,50 @@ This often happens for new users.
 *  I was 1 of these new users  who reported many such problems
 
 Heck, it often happens for long-standing users as well
-
-*  undoubtedly over time one learns not to do things that have caused such problems,  whether consciously or unconsciously.
+*  although undoubtedly over time one learns not to do things that have caused such problems,  whether consciously or unconsciously.
 
 
 This wiki page will  hopefully  help others avoid these problems more quickly.
 
-= foo = 
+= Hangs, Freezes, Crashes, or Stalls? =
+
+Many people report stalls of several seconds or less than a minute.
+Many people hangs and freezes  and do not know if they are permanent or not.   
+In some cases I (Ag)  have deliberately left my hung or frozen PC  running while I went away to do something else,
+curious to see if  the long-term stall ever recovers.
+Sometimes  Dragon will recover after as much as 15 minutes, and in one notable situation 45 minutes of frozen-ness.
+Obviously that is not a scalable solution.
+
+Many people report hangs and freezes that affect Dragon and speech input in general.
+
+Sometimes  it affects Dragon, sometimes it affects the applications the Dragon is controlling.
+
+Much more rarely does it freeze the entire PC.  But that has been seen too.
+
+More rarely do you see Dragon itself crash...  but there are reports in the KnowBrainer forum of Dragon core dumps.  sometimes they are repeatable and you can avoid the problem.   sometimes we don't know exactly what caused the court on and we just commiserate.
+
+More rarely do you see Dragon  causes a Blue Screen of Death.  But they definitely occur.   If they occur a lot you will undoubtedly be told to reinstall your OS from scratch, and possibly replace flaky hardware components..
+
+==  Recovering from Hangs, Freezes, Crashes, or Stalls ==
+
+Sometimes you can solve performance problems (long stalls)  by closing and then reloading a Dragon user profile.  Saving and then reloading the same Dragon user profile may just reload the same performance problem. Reloading a different user profile, e.g. one that you have backup, may avoid this.   Of course, if Dragon is long-term hung you will probably need to exit the current Dragon instance to make progress.
+
+Restarting just the Dragon related apps  often is sufficient to get you working again. 
+Add-ons like SpeechStart+ RESTART DRAGON   give you a voice command that can sometimes restart Dragon without using Dragon itself to perform the speech recognition.
+TBD:  link to below batch script.
+
+The standard solution to so many PC problems, restarting the PC,  is often a fairly good approach. Paranoia about corrupting your Dragon profile or other state by restarting at an arbitrary place seems to be over blown, as long as you are not doing the restart immediately after  telling Dragon to "Save User Profile".   this applies both to nice ctl-alt-del restart,  and too hard PC reset,  e.g. power cycling.
+
+Of course restarting your PC may take longer than restarting Dragon by itself. However, there is some anecdotal evidence that sometimes restarting Dragon by itself does not cure the performance problems -  whereas restarting the PC may cure them for a longer time.
+
+Some of us have rules of thumb like restarting the PC whenever restarting Dragon itself has taken more than 15 minutes.
+
+== After that... ==
+
+Restarting Dragon and/or your PC is the usual short-term recovery.
+
+Going further,  subsequent sections talk about things that you may be able to do to avoid the problems in the future.
+
 = The usual suspects =
 
 == Corrupt User Profile - often not, but create a new one anyway ==
