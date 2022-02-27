@@ -1,3 +1,4 @@
+#FAQ
 
 BRIEF:  in addition to explicit control of capitalization, Dragon dictation implicitly tries to track the beginning of sentences so that it can implicitly capitalize the 1st word in the sentence.  Unfortunately, this does not always work.
 
