@@ -1,6 +1,19 @@
+
+BRIEF:  in addition to explicit control of capitalization, Dragon dictation implicitly tries to track the beginning of sentences so that it can implicitly capitalize the 1st word in the sentence.  Unfortunately, this does not always work.
+
+You can control yourself as in **https://www.nuance.com/products/help/dragon/dragon-for-mac/enx/Content/Formatting/Capitalization.htm**.
+
+Eg you can say "nocaps word" or "no caps on ..."
+
+Some AutoHotKey packages provide a "lowercase lock" feature: e.g. https://github.com/AndyGlew/manx-UI--Speech/blob/main/CapsLock%2B%2B_including_letter-killing-Thunderbird.ahk
+
+
+
+DETAIL:
+
 Dragon dictation is designed for dictating text in human readable documents.  You can control capitalization as described in **https://www.nuance.com/products/help/dragon/dragon-for-mac/enx/Content/Formatting/Capitalization.htm**
 
-Dragon also provides  some _implicit control of capitalization_, e.g. trying to infer when you write the beginning of a sentence that should be capitalized.  Unfortunately this does not always work. It assumes that you are only dictating text, not intermixing dictation and typing.  It assumes that it can see all of the context, so that it knows when you are at the start of a sentence are not.  It can lose track,  e.g. when you have typed something yourself, or when you have moved to a different place in a document, particularly in a document or an application that is not fully speech-enabled, so Dragon cannot parse the context of your text entry point.
+Dragon also provides  some **_implicit control of capitalization_**, e.g. trying to infer when you write the beginning of a sentence that should be capitalized.  Unfortunately this does not always work. It assumes that you are only dictating text, not intermixing dictation and typing.  It assumes that it can see all of the context, so that it knows when you are at the start of a sentence are not.  It can lose track,  e.g. when you have typed something yourself, or when you have moved to a different place in a document, particularly in a document or an application that is not fully speech-enabled, so Dragon cannot parse the context of your text entry point.
 
 This applies to both the "Dictation" and the "Dictation & Commands"  recognition modes. The mixed dictation mode in particular makes it easy  for Dragon to lose track.
 
