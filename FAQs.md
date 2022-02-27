@@ -36,6 +36,8 @@ And some  lower priority FAQ  items:
 
 * [[How to kill Dragon]]
 
+* [[Disabling Dragon capitalization]]
+
 
 
 
