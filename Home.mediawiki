@@ -1,5 +1,9 @@
 Welcome to the manx-UI--Speech wiki.
 
+= [[Why the Name?]] =
+
+=  what's this all about, eh? =
+
 I (Andy Glew, Ag) have long been threatening in places like the KnowBrainer forums  to create a wiki and GitHub repository to collect BKMs and  code stuff related to speech recognition.
 
 BKMs =  Best Known Methods
@@ -25,7 +29,6 @@ I am obviously not doing this very assiduously. After using Atlassian Confluence
 Should we upgrade or wait?.   
 
 
-= [[Why the Name?]] =
 
 = Finding Stuff in This Wiki =
 
