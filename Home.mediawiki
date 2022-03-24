@@ -27,8 +27,6 @@ Obviously, discussion in the wiki, code in the repo, with the usual crap that  s
 == 2022-03-24 ==
 
 [[Problematic Applications]]
-* [[Thunderbird email is problematic with Dragon speech recognition]]
-* [[Microsoft OneNote is problematic with Dragon speech recognition]]
 
 == 2022-02-08 ==
 I am obviously not doing this very assiduously. After using Atlassian Confluence I am finding the [[GitHub wiki is a pain]]. --  and I don't like Atlassian Confluence.  But let me try again,  with a timely item: ... [[Windows 11 and Speech Recognition]] ...
@@ -51,7 +49,10 @@ In the meantime, some of the wiki pages added here will probably be orphaned, fi
 
 BTW,  here is the first  actual content page: [[Training Custom Words is Usually Not Needed]]. Yeah, I have linked here, but I suspect I will not always do this because  it is a hassle that is easily avoided by the appropriate tools.
 
+== [[Problematic Applications]] ==
+
 == [[Catch-All]] == 
+
 
 
 [[Dragon speech recognition]]
