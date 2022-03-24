@@ -4,6 +4,16 @@ But there is more here the eye,  and it is a surprisingly big obstacle to users 
 
 In an ideal world  the artificial intelligence in your PC might be listening to everything you say, and might be able to find when you're talking to it versus somebody else. But we don't live in an ideal world, so we have to speak into a microphone, turning the microphone on and off. And restarting Dragon when it stalls or hangs.
 
+== BKM: What I (Ag) do (now 2022-03-24) ==
+
+I usually turn the Dragon microphone on and off by multi-click key-bindings to track all buttons:  double-click XButton1/ trackball upper left to turn on, double-click XButton2 trackball upper right to turn off. (TBD: post: my own AutoHotKey multi-click key-binding package).
+
+I have a jack of all trades AutoHotKey menu that contains Dragon microphone on/off, as well as a lot of other stuff.  This menu is bound to  press and hold of XButton2/UR.
+
+I have Dragon hot key-bindings microphone on/off toggle ctl-alt-shift-F12 and press-to-talk (PTT) F11. But I seldom use these, since I find it easier to double-click my trackball  buttons. I keep these around mainly just in case, e.g. in case I met a system where I do not have my trackball.
+
+
+
 ==  Standard Dragon Microphone On/Off ==
 
 Of course, if you have started using Dragon you know how to turn Dragon on and off using the button,  e.g.  when the button in the DragonBar is red/off  press it to turn green/on.  Similarly in the system tray, and with the classic DragonBar.
