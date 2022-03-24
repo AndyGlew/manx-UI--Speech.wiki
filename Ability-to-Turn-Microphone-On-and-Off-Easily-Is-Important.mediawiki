@@ -227,11 +227,13 @@ Hey, here's something that I could try: if I can find or write an app to have th
 
 I hope soon to return to using PCByVoice SpeechStart+'s "microphone on",  which  I found  to be one of the most pleasant approaches. But I found that nearly every tool with Dragon occasionally stalls. It is nice to have more than one.  as mentioned above, I disabled it when I was thrashing around for  causes of Dragon stalls, and I have not yet reenabled it.
 
-at the moment I use
+at the moment I mainly use
 
-*  my Bluetooth media remote wristband PTT/off/on
+*   double-click trackball XButton1 and XButton2 to turn microphone on/off unconditionally
 *   mouse to the button on the DragonBar -  I can still use the mouse,  but if I use it too much it hurts
 *  I have the Dragon on/off hotkey bound to  control-shift-alt-F12, and PTT bound to F11.  I like it that they are next to each other. I wish that F12 were not used by other applications
+
+and others as summarized at the top
 
 plus  more extreme measures to turn Dragon off
 
@@ -243,4 +245,4 @@ plus  more extreme measures to turn Dragon off
 
 although I suppose these are not really good ways of controlling dictation. More like how to  start over when Dragon hangs.
 
-whereas microphone on/off commands, whether bound to Dragon hotkeys or implemented via PCByVoice SpeechStart+ or a PTT key on your microphone or on my wristband are ways of avoiding the large number of stalls and hangs that seem to be by dragon's   "go to sleep" command.
+whereas microphone on/off commands,  howsoever accessed, are ways of avoiding the large number of stalls and hangs that seem to be  caused by dragon's   "go to sleep" command.
