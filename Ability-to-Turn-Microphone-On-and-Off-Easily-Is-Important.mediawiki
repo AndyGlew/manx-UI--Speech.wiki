@@ -10,9 +10,9 @@ I usually turn the Dragon microphone on and off by multi-click key-bindings to t
 
 I have a jack of all trades AutoHotKey menu that contains Dragon microphone on/off, as well as a lot of other stuff.  This menu is bound to  press and hold of XButton2/UR.
 
-I have Dragon hot key-bindings microphone on/off toggle ctl-alt-shift-F12 and press-to-talk (PTT) F11. But I seldom use these, since I find it easier to double-click my trackball  buttons. I keep these around mainly just in case, e.g. in case I met a system where I do not have my trackball.
+I have Dragon hot key-bindings microphone on/off toggle ctl-alt-shift-F12 and press-to-talk (PTT) F11. But I seldom use these, since I find it easier to double-click my trackball  buttons. I keep these around mainly just in case, e.g. in case I I'm using a system where I do not have my trackball.
 
-
+For good measure I have my jack of all trades menu bound to trackpad three finger triple click,  and can turn the microphone on/off that way -  because my laptop always has a trackpad, but I don't always have my trackball.
 
 ==  Standard Dragon Microphone On/Off ==
 
