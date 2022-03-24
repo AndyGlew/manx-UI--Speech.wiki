@@ -15,7 +15,7 @@ I (Ag) found this problematic enough that I wrote AutoHotKey code to disable all
 
 Furthermore, Thunderbird  keyboard shortcuts are extremely context-sensitive. Not just on which window is active, which Dragon can handle, but also depending on which user interface  components are active.    standard Dragon scripting cannot handle much of this context sensitivity. AutoHotKey can do a better job, but it's still annoying to deal with.
 
-== [[cannot just automate in JavaScript]] ==
+== Thunderbird JavaScript plug-ins have been crippled recently ==
 
 You would think that it should be possible to automate a lot of things in Thunderbird JavaScript.
 
@@ -23,7 +23,7 @@ Not true. Thunderbird has greatly restricted the power of its scripting systems.
 
 == [[Stalls]] ==
 
-Many stalls in  using Dragon in Thunderbird, at least until I realized that I need to disable parsing many GUI elements.
+Many stalls in using Dragon in Thunderbird, at least until I realized that I need to disable parsing many GUI elements.
 
 
 
