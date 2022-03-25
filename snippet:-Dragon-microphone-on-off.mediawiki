@@ -12,7 +12,9 @@ because it can fail if the user has defined different Dragon hotkeys.
 Unfortunately, I found that using Dragon's COM objects  suffered stalls and hangs and deadlocks unless the code was organized in a way that I have not yet back ported to the old code.
 
 If anybody wants to try this approach I would just use the hotkeys
-approach for now. See [[#Old Code to turn Dragon microphone on and off  using Dragon hotkeys]]
+approach for now. See [[#Old Code to turn Dragon microphone on and off using Dragon hotkeys]]
+
+See [[#more detail]]
 
 But if anyone wants to do the right thing and use the COM object
 approach, and can avoid the hangs installs less painfully than I did,
