@@ -12,11 +12,8 @@ because it can fail if the user has defined different Dragon hotkeys.
 Unfortunately, I found that using Dragon's COM objects  suffered stalls and hangs and deadlocks unless the code was organized in a way that I have not yet back ported to the old code.
 
 If anybody wants to try this approach I would just use the hotkeys
-approach for now. See [[#Old Code to turn Dragon microphone on and off using Dragon hotkeys]]
+approach for now. See [[snippet:-Dragon-microphone-on-off#Old_Code_to_turn_Dragon_microphone_on_and_off_using_Dragon_hotkeys]]
 
-See [[snippet:-Dragon-microphone-on-off#more_detail more detail]]
-
-[[#See also]]
 
 
 
@@ -24,18 +21,15 @@ But if anyone wants to do the right thing and use the COM object
 approach, and can avoid the hangs installs less painfully than I did,
 I'd love to use your code!
 
-== See also ==
-klkk
-
 ==  more detail ==
 
-The first  approach [[#Old-Code-to-turn-Dragon-microphone-on-and-off--using-Dragon-hotkeys]]
+The first  approach [[snippet:-Dragon-microphone-on-off#Old_Code_to_turn_Dragon_microphone_on_and_off_using_Dragon_hotkeys]]
 was my very first try, is very old, and should no
 longer be used - or at least  should no longer be used if the COM object
 approach is reliable, and if I'm willing to spend the time to
 rewrite my existing microphone on/off code.
 
-The second  approach [[#Newer-Code-to-turn-Dragon-mic-on/off-using-COM-object-calls]]
+The second  approach [[snippet:-Dragon-microphone-on-off#Newer_Code_to_turn_Dragon_mic_onoff_using_COM_object_calls]]
 Dragon microphone off via a timeout - as opposed to using the standard
 Dragon mechanism that sends Dragon to sleep after a timeout.
 Since
@@ -216,7 +210,7 @@ Even this occasionally stalls, but for the most part if the transient script sta
 it will be killed and restarted the next time the timer tries to run it.
 (but even this occasionally stalls...)
 
-See [[#conjectures-about-stalls-and-hangs-and-deadlocks]]
+See [[snippet:-Dragon-microphone-on-off#conjectures_about_stalls_and_hangs_and_deadlocks]]
 
 ==  painful COM object code using lots of error handling ==
 
