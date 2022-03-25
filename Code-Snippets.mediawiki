@@ -1,0 +1,40 @@
+I really should be sharing much more of  my code -  much more of my Dragon/AutoHotKey code. 
+But I am embarrassed...
+
+So I'll start by just sharing snippets of code.
+
+== FUD, Blush, Rush ==
+
+=== FUD ===
+
+I blush to admit that I suffer a bit of FUD about sharing my speech system. Actually, I suffer FUD about sharing any code, particularly code that shows configurations, what tools I am using, because any such exposure makes it easier for somebody to attack me.
+
+I have FUD about admitting that I use AutoHotKey, since AutoHotKey is a huge potential source of security holes.   but I publicly admitted that I use AutoHotKey all over the place, so I need to get over that...
+
+But more particularly I have FUD  about telling people what speech commands I use.  not just because speech commands are powerful potential security holes like any scripting language, but also because they  can be invoked in a somewhat remote manner.  e.g. if I am browsing  the web or reading email on my phone at the same time as I have Dragon speech recognition active on a PC, there is a possibility that a video or audio tape might start playing spontaneously on entering a new page or email, and that video or audio tape might  be recognized as speech commands by the PC that is currently listening.    I believe I have also had problems  where playing a recording on my PC has been recognized as speech commands on that same PC.  plus of course many of us have had people walk into our offices and start talking.     this is mostly a concern with respect to accidents, but it is also potential deliberate security attack.
+
+And then there is the lowest level:   I have FUD that I might accidentally have put something sensitive in some of my code repositories.   of course I should not, but it can have happened.   some people put passwords in their Dragon  custom words/vocabulary.
+
+
+
+
+
+=== not yet  freestanding extractable ===
+
+Actually not just embarrassed, but also I have not yet prepared many of the scripts to be freestanding  or easily extractable.  Since I have a lot of scripts I reuse a lot of code  via libraries  which I suffix .ahk-lib.   and then I have top-level scripts that #include the libraries.
+
+=== 
+
+Also I doubt that many other people here are interested in using all of my AutoHotKey tricks. For example I don't get anybody else seems to be interested in using my multi-click code that allows me to bind separate commands to double-click, single click click and hold, double-click and hold, triple click and hold etc.    So my scripts are unlikely  just work out  of the box for you.   
+
+=== no automated test suite ===
+
+I am also quite embarrassed that I don't have an automated test suite for these things.  I'm in the  middle of refactoring to use a proxy object almost everywhere that will permit such automated tests,  but it is a background task.
+
+=== my git repository needs refactoring into sub repositories ===
+
+I really should just share all of my scripts -  i.e. put them all on GitHub -  but some of them I'm just not quite ready to share yet.   In large part because  my scripts live in a very large personal repository  that contains stuff for many programs, not just AutoHotKey and Dragon.  I really should refactor my git repository  to provide separate  repositories for the Dragon/AutoHotKey stuff  and the generic AutoHotKey stuff that  the Dragon stuff uses.  but that will take some time.  (Don't let me start ranting about the limitations of git not providing partial clones&checkouts...   and if you think that git does provide partial checkouts please tell me how (but I hope you know what you're talking about because most people don't)).
+
+== hence snippets ==
+So I'll start by just sharing snippets of code.
+
