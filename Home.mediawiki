@@ -26,6 +26,16 @@ Obviously, discussion in the wiki, code in the repo, with the usual crap that  s
 == 2022-03-25 ==
 
 === [[Code Snippets]] ===
+=== Yet another [[Reasons I hate GitHub]] - colons in  wiki page names ===
+GitHub allows wiki page names to be created that contain colons in them.
+
+However, the GitHub desktop tool on Windows dies ---  because colons are not allowed in Windows file names.
+
+I know, it's just one of the standard problems,  and one might reasonably blame Windows and not GitHub.
+Nevertheless, many many wikis do not have  this  limitation.
+
+Anyway,  I just went and  quickly renamed all of the  pages in this wiki that had: their names.
+but of course this will have broken links, because [[GitHub wiki has no renaming support]]
 
 
 == 2022-03-24 ==
