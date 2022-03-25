@@ -10,7 +10,7 @@ So I'll start by just sharing snippets of code.
 * no automated test suite
 * my git repository needs refactoring into sub repositories
 
-= hence snippets ==
+= hence snippets =
 
 reiterating: I really should be sharing much more of  my code -  much more of my Dragon/AutoHotKey code. 
 But I am embarrassed...
