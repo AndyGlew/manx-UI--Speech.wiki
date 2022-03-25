@@ -4,15 +4,22 @@ But I am embarrassed...
 So I'll start by just sharing snippets of code.
 
 = [[FUD, Blush, Rush]] =
-* FUD  about Sharing Speech Commands ===
-* not yet  freestanding extractable ===
+* FUD  about Sharing Speech Commands
+* not yet  freestanding extractable
 * Nobody wants all of my stuff
-* no automated test suite ===
-* my git repository needs refactoring into sub repositories ===
+* no automated test suite
+* my git repository needs refactoring into sub repositories
+
 = hence snippets ==
 
 reiterating: I really should be sharing much more of  my code -  much more of my Dragon/AutoHotKey code. 
 But I am embarrassed...
 
 So I'll start by just sharing snippets of code.
+
+Why am I sharing these snippets as wiki pages?  when I could just share the snippets in the source code repository...
+*  mainly because wiki pages allow me to  provide little bit of commentary about how to be used
+*  and emphasize that they are not directly  usable, the way one might expect that an actual source code file does
+
+== [[snippet: Dragon microphone on/off]] ==
 
