@@ -3,9 +3,9 @@ But I am embarrassed...
 
 So I'll start by just sharing snippets of code.
 
-== FUD, Blush, Rush ==
+== [[FUD, Blush, Rush]] ==
 
-=== FUD ===
+=== FUD  about Sharing Speech Commands ===
 
 I blush to admit that I suffer a bit of FUD about sharing my speech system. Actually, I suffer FUD about sharing any code, particularly code that shows configurations, what tools I am using, because any such exposure makes it easier for somebody to attack me.
 
@@ -13,10 +13,19 @@ I have FUD about admitting that I use AutoHotKey, since AutoHotKey is a huge pot
 
 But more particularly I have FUD  about telling people what speech commands I use.  not just because speech commands are powerful potential security holes like any scripting language, but also because they  can be invoked in a somewhat remote manner.  e.g. if I am browsing  the web or reading email on my phone at the same time as I have Dragon speech recognition active on a PC, there is a possibility that a video or audio tape might start playing spontaneously on entering a new page or email, and that video or audio tape might  be recognized as speech commands by the PC that is currently listening.    I believe I have also had problems  where playing a recording on my PC has been recognized as speech commands on that same PC.  plus of course many of us have had people walk into our offices and start talking.     this is mostly a concern with respect to accidents, but it is also potential deliberate security attack.
 
-And then there is the lowest level:   I have FUD that I might accidentally have put something sensitive in some of my code repositories.   of course I should not, but it can have happened.   some people put passwords in their Dragon  custom words/vocabulary.
+And then there is the lowest level:   I have FUD that I might accidentally have put something sensitive in some of my code repositories.  Of course I should not, but it can have happened.   [[https://www.knowbrainer.com/forums/forum/messageview.cfm?catid=4&threadid=35457 some people put passwords in their Dragon  custom words/vocabulary]]. I think that is a bad idea, I don't think I have ever done so, but I must admit I have been tempted... ( especially if I'm considering using DiceWare passwords).
 
+Anyway, I should not be sharing my custom words ... except that at the moment my Dragon custom words are version controlled in the same repository as my Dragon/AutoHotKey speech commands.    I probably should stop doing that,  refactor my git repos, and not share my custom words...    but, more and more I am using speech commands to reduce combinatoric explosion of vocabulary, so in some sense custom words and speech commands are equivalent, and hence  not sharing one but sharing the other is inconsistent.
 
+It would not be so bad if it were easy to  split my custom words into two sets, the totally public and the stuff that I want to keep private. Dragon does not  support that directly, but I could fairly easily create a workflow to do so. Ditto commands. I just haven't done so yet.
 
+([[Wish: tag custom words  and speech commands with security/privacy labels]] -  a special case of  [[Wish:  fine grain versus coarse grain separation of security domains]].)
+
+I contend that these are valid security concerns,  both in general and in specific for speech recognition.
+I admit that  most of these should not be concerns, that I should be doing the right thing.
+I am just not 100% certain that I am currently doing the right thing, and I am reluctant to do full sharing until I have checked.
+i.e. I am probably safe, but I am not 100% sure.
+Which is the definition of FUD - Fear Uncertainty and Doubt.
 
 
 === not yet  freestanding extractable ===
