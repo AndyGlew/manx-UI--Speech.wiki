@@ -16,9 +16,16 @@ approach for now. See [[#Old Code to turn Dragon microphone on and off using Dra
 
 See [[snippet:-Dragon-microphone-on-off#more_detail more detail]]
 
+[[#See also]]
+
+
+
 But if anyone wants to do the right thing and use the COM object
 approach, and can avoid the hangs installs less painfully than I did,
 I'd love to use your code!
+
+== See also ==
+klkk
 
 ==  more detail ==
 
