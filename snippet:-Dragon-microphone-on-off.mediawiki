@@ -1,6 +1,6 @@
 
 
-=  Dragon Mike on/off using hotkeys versus COM object =
+=  Dragon Mic on/off using hotkeys versus COM object =
 
 Here I present two different ways of turning the Dragon microphone on or off:
 *  older: using Dragon's hotkeys
