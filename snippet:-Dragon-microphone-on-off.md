@@ -59,13 +59,13 @@ occasionally stalls...)
 
 The constants  come from below ...  which is yet another place that needs a refactor cleanup.
 
-	global
-	dgnmicDisabled	:= 0	;%DgnMicStateConstants_dgnmicDisabled	= 0
-	dgnmicOff	:= 1	;%DgnMicStateConstants_dgnmicOff	= 1
-	dgnmicOn	:= 2	;%DgnMicStateConstants_dgnmicOn		= 2
-	dgnmicSleeping	:= 3	;%DgnMicStateConstants_dgnmicSleeping	= 3
-	dgnmicPause	:= 4	;%DgnMicStateConstants_dgnmicPause	= 4
-	dgnmicResume	:= 5	;%DgnMicStateConstants_dgnmicResume	= 5
+        global
+        dgnmicDisabled  := 0    ;%DgnMicStateConstants_dgnmicDisabled   = 0
+        dgnmicOff       := 1    ;%DgnMicStateConstants_dgnmicOff        = 1
+        dgnmicOn        := 2    ;%DgnMicStateConstants_dgnmicOn         = 2
+        dgnmicSleeping  := 3    ;%DgnMicStateConstants_dgnmicSleeping   = 3
+        dgnmicPause     := 4    ;%DgnMicStateConstants_dgnmicPause      = 4
+        dgnmicResume    := 5    ;%DgnMicStateConstants_dgnmicResume     = 5
 
 if you are coding in Dragon Basic you can simply import the library,
 but as far as I know I needed to add  the  constants to AutoHotKey myself
