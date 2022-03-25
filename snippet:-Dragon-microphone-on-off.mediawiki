@@ -113,72 +113,72 @@ the COM object has occasionally cause Dragon to hang.
 
    verbose_Turn_Dragon_mic_ON()
    {
-	   Turn_Dragon_mic_ON()
-	   ;;my_speak("Dragon microphone should be on")
-	   my_speak("mic on for dragon supposedly")
-	   return "OK"
+           Turn_Dragon_mic_ON()
+           ;;my_speak("Dragon microphone should be on")
+           my_speak("mic on for dragon supposedly")
+           return "OK"
    }
 
    verbose_Turn_Dragon_mic_OFF()
    {
-	   Turn_Dragon_mic_OFF()
-	   ;;my_speak("Dragon microphone should be off")
-	   my_speak("mic off for dragon supposedly")
-	   return "OK"
+           Turn_Dragon_mic_OFF()
+           ;;my_speak("Dragon microphone should be off")
+           my_speak("mic off for dragon supposedly")
+           return "OK"
    }
 
    Turn_Dragon_mic_ON()
    {
-	   local
-	   sleeptime := 50
-	   sleep %sleeptime%
-	   critical on
-	   ;; Unconditionally turn the Dragon microphone on
-	   ;; KLUGE: toggling PTT  to ensure off
-	   ;;        and then using the toggle to turn on
-	   ;; TBD: I wish there was a cleaner way to do this
-	   if(1)
-	   {
-		   Send_PTT_up()
-		   sleep %sleeptime%
-		   Send_PTT_down()
-		   sleep %sleeptime%
-		   Send_PTT_up()
-	   }
-	   sleep 300
-	   Send_Dragon_mic_on_off_toggle()
-	   critical off
+           local
+           sleeptime := 50
+           sleep %sleeptime%
+           critical on
+           ;; Unconditionally turn the Dragon microphone on
+           ;; KLUGE: toggling PTT  to ensure off
+           ;;        and then using the toggle to turn on
+           ;; TBD: I wish there was a cleaner way to do this
+           if(1)
+           {
+                   Send_PTT_up()
+                   sleep %sleeptime%
+                   Send_PTT_down()
+                   sleep %sleeptime%
+                   Send_PTT_up()
+           }
+           sleep 300
+           Send_Dragon_mic_on_off_toggle()
+           critical off
 
    }
 
    Turn_Dragon_mic_OFF()
    {
-	   local
-	   sleeptime := 50
-	   ;; Unconditionally turn the Dragon microphone on
-	   ;; KLUGE: toggling PTT  to ensure off
-	   ;; TBD:  I wish there was a cleaner way to do this
-	   Send_PTT_up()
-	   sleep,%sleeptime%
-	   Send_PTT_down()
-	   sleep,%sleeptime%
-	   Send_PTT_up()
-	   sleep,%sleeptime%
+           local
+           sleeptime := 50
+           ;; Unconditionally turn the Dragon microphone on
+           ;; KLUGE: toggling PTT  to ensure off
+           ;; TBD:  I wish there was a cleaner way to do this
+           Send_PTT_up()
+           sleep,%sleeptime%
+           Send_PTT_down()
+           sleep,%sleeptime%
+           Send_PTT_up()
+           sleep,%sleeptime%
    }
 
 
     Send_Dragon_mic_on_off_toggle()
     {
-	    Send,+^!{F12}
-	    ;;msgbox,sending F12 to Turn Dragon mic ON
+            Send,+^!{F12}
+            ;;msgbox,sending F12 to Turn Dragon mic ON
     }
     Send_PTT_down()
     {
-	    Send,{F11 down}
+            Send,{F11 down}
     }
     Send_PTT_up()
     {
-	    Send,{F11 up}
+            Send,{F11 up}
     }
 
 
@@ -220,158 +220,158 @@ having to do that split.
 
    Turn_Mic_Off_If_Asleep()
    {
-	   local
-	   global DgnMicBtn
-	   global dgnmicSleeping
-	   global dgnmicOff
+           local
+           global DgnMicBtn
+           global dgnmicSleeping
+           global dgnmicOff
 
 
-	   log_Mic_stuff("start: Turn_Mic_Off_If_Asleep")
+           log_Mic_stuff("start: Turn_Mic_Off_If_Asleep")
 
-	   if( ! WinExist("ahk_exe dragonbar.exe") )
-	   {
-		   log_Mic_stuff("DragonBar  window does not exist")
-		   return
-	   }
+           if( ! WinExist("ahk_exe dragonbar.exe") )
+           {
+                   log_Mic_stuff("DragonBar  window does not exist")
+                   return
+           }
 
-	   try {
-		   open_DgnMicBtn_MicBtn()
-	   }
-	   catch e {
-		   emsg := "caught error try'ing to open_DgnMicBtn_MicBtn`n" . "`t" . exception_msg(e)
-		   log_Mic_stuff(emsg)
-		   throw emsg
-	   }
+           try {
+                   open_DgnMicBtn_MicBtn()
+           }
+           catch e {
+                   emsg := "caught error try'ing to open_DgnMicBtn_MicBtn`n" . "`t" . exception_msg(e)
+                   log_Mic_stuff(emsg)
+                   throw emsg
+           }
 
-	   try {
-		   local state := DgnMicBtn.MicState
-		   log_Mic_stuff("DgnMicBtn.MicState: " . state . " " . dgnMicState_to_string(state) )
-		   if (state == dgnmicSleeping)
-		   {
-			   try {
-				   DgnMicBtn.MicState := dgnmicOff
-			   }
-			   catch e {
-				   emsg := "caught error try'ing to turn sleeping mic off`n" . "`t" . exception_msg(e)
-				   log_Mic_stuff(emsg)
-				   throw emsg
-			   }
-			   log_Mic_stuff("Mic sleeping --> off")
-			   ;;tooltip,% "MicState=sleeping => turn off: " . DgnMicBtn.MicState
-		   }
-	   }
-	   catch e {
-		   emsg := "caught error after mic state check:`n"
-		   . "`t" . "DgnMicBtn.MicState: " . state . " " . dgnMicState_to_string(state)
-		   . "`t" . exception_msg(e)
+           try {
+                   local state := DgnMicBtn.MicState
+                   log_Mic_stuff("DgnMicBtn.MicState: " . state . " " . dgnMicState_to_string(state) )
+                   if (state == dgnmicSleeping)
+                   {
+                           try {
+                                   DgnMicBtn.MicState := dgnmicOff
+                           }
+                           catch e {
+                                   emsg := "caught error try'ing to turn sleeping mic off`n" . "`t" . exception_msg(e)
+                                   log_Mic_stuff(emsg)
+                                   throw emsg
+                           }
+                           log_Mic_stuff("Mic sleeping --> off")
+                           ;;tooltip,% "MicState=sleeping => turn off: " . DgnMicBtn.MicState
+                   }
+           }
+           catch e {
+                   emsg := "caught error after mic state check:`n"
+                   . "`t" . "DgnMicBtn.MicState: " . state . " " . dgnMicState_to_string(state)
+                   . "`t" . exception_msg(e)
 
-		   log_Mic_stuff(emsg)
-		   throw emsg
-	   }
-	   log_Mic_stuff("end: Turn_Mic_Off_If_Asleep")
+                   log_Mic_stuff(emsg)
+                   throw emsg
+           }
+           log_Mic_stuff("end: Turn_Mic_Off_If_Asleep")
 
-	   ;; ^^^ Not trying to clean up any errors
-	   ;; vvv let caller clean up errors
-	   ;;;vvv or simply exit the app and rely on OS
+           ;; ^^^ Not trying to clean up any errors
+           ;; vvv let caller clean up errors
+           ;;;vvv or simply exit the app and rely on OS
 
-	   return
+           return
 
    }
 
 
    open_DgnMicBtn_MicBtn()
    {
-	   local
-	   global DgnEngine
-	   global DgnMicBtn
+           local
+           global DgnEngine
+           global DgnMicBtn
 
-	   log_Mic_stuff("start: open_DgnMicBtn_MicBtn")
-	   try
-	   {
+           log_Mic_stuff("start: open_DgnMicBtn_MicBtn")
+           try
+           {
 
-		   if( ! WinExist("ahk_exe dragonbar.exe") )
-		   {
-			   emsg := "DragonBar not found - throwing..."
-			   log_Mic_stuff(emsg)
-			   throw emsg
-			   return
-		   }
+                   if( ! WinExist("ahk_exe dragonbar.exe") )
+                   {
+                           emsg := "DragonBar not found - throwing..."
+                           log_Mic_stuff(emsg)
+                           throw emsg
+                           return
+                   }
 
-		   try {
-			   log_Mic_stuff("trying DgnEngine := ComObjCreate(Dragon.DgnEngineControl)")
-			   DgnEngine:= ComObjCreate("Dragon.DgnEngineControl")
-			   if( DgnEngine == "" )
-			   {
-				   emsg := "ERROR: ComObjCreate DgnEngine=Dragon.DragonEngineControl: empty string"
-				   log_Mic_stuff(emsg)
-				   throw emsg
-			   }
-			   if( ! IsObject(DgnEngine) )
-			   {
-				   emsg := "ERROR: ComObjCreate DgnEngine=Dragon.DragonEngineControl: not IsObject"
-				   log_Mic_stuff(emsg)
-				   throw emsg
-			   }
-			   DgnEngine.Register(0)
-			   log_Mic_stuff("DgnEngine=Dragon.DgnEngineControl registered")
-		   }
-		   catch e {
-			   emsg := "ERROR: caught: ComObjCreate DgnEngine=Dragon.DragonEngineControl:" "`n" . "`t" . exception_msg(e)
-			   log_Mic_stuff(emsg)
-			   throw emsg
-			   return
-		   }
-		   try {
-			   log_Mic_stuff("trying  to access speaker_name = DgnEngine.Speaker")
+                   try {
+                           log_Mic_stuff("trying DgnEngine := ComObjCreate(Dragon.DgnEngineControl)")
+                           DgnEngine:= ComObjCreate("Dragon.DgnEngineControl")
+                           if( DgnEngine == "" )
+                           {
+                                   emsg := "ERROR: ComObjCreate DgnEngine=Dragon.DragonEngineControl: empty string"
+                                   log_Mic_stuff(emsg)
+                                   throw emsg
+                           }
+                           if( ! IsObject(DgnEngine) )
+                           {
+                                   emsg := "ERROR: ComObjCreate DgnEngine=Dragon.DragonEngineControl: not IsObject"
+                                   log_Mic_stuff(emsg)
+                                   throw emsg
+                           }
+                           DgnEngine.Register(0)
+                           log_Mic_stuff("DgnEngine=Dragon.DgnEngineControl registered")
+                   }
+                   catch e {
+                           emsg := "ERROR: caught: ComObjCreate DgnEngine=Dragon.DragonEngineControl:" "`n" . "`t" . exception_msg(e)
+                           log_Mic_stuff(emsg)
+                           throw emsg
+                           return
+                   }
+                   try {
+                           log_Mic_stuff("trying  to access speaker_name = DgnEngine.Speaker")
 
-			   speaker_name := DgnEngine.Speaker
-			   log_Mic_stuff("DgnEngine=Dragon.DgnEngineControl speaker_name=<" . speaker_name . ">")
-			   ;; NO CLEANUP: DgnEngineControl <--  this is where I used to try to clean it up
-		   }
-		   catch e {
-			   emsg := "ERROR: caught:  trying to access speaker_name = DgnEngine.Speaker" . "`n" . "`t" . exception_msg(e)
-			   log_Mic_stuff(emsg)
-			   throw emsg
-		   }
-		   if( speaker_name == "" )
-		   {
-			   emsg := "EXPECTED exception condition - not ERROR"
-			   . "`n`t" . "speaker/user profile NOT found"
-			   ;;. " `nDgnEngine=Dragon.DgnEngineControl should be already closed"
-			   log_Mic_stuff(emsg)
-			   throw emsg
-			   ;; ^^ throwing, because while not an error
-			   ;; don't want to have to check return values
-			   ;; i.e. using throw/exception for unusual circumstancesg
-			   ;; profile not running?
-			   return
-		   }
-		   log_Mic_stuff("speaker/user profile FOUND: " . speaker_name)
-		   ;; . "`n`tDgnEngine=Dragon.DgnEngineControl should be already closed")
+                           speaker_name := DgnEngine.Speaker
+                           log_Mic_stuff("DgnEngine=Dragon.DgnEngineControl speaker_name=<" . speaker_name . ">")
+                           ;; NO CLEANUP: DgnEngineControl <--  this is where I used to try to clean it up
+                   }
+                   catch e {
+                           emsg := "ERROR: caught:  trying to access speaker_name = DgnEngine.Speaker" . "`n" . "`t" . exception_msg(e)
+                           log_Mic_stuff(emsg)
+                           throw emsg
+                   }
+                   if( speaker_name == "" )
+                   {
+                           emsg := "EXPECTED exception condition - not ERROR"
+                           . "`n`t" . "speaker/user profile NOT found"
+                           ;;. " `nDgnEngine=Dragon.DgnEngineControl should be already closed"
+                           log_Mic_stuff(emsg)
+                           throw emsg
+                           ;; ^^ throwing, because while not an error
+                           ;; don't want to have to check return values
+                           ;; i.e. using throw/exception for unusual circumstancesg
+                           ;; profile not running?
+                           return
+                   }
+                   log_Mic_stuff("speaker/user profile FOUND: " . speaker_name)
+                   ;; . "`n`tDgnEngine=Dragon.DgnEngineControl should be already closed")
 
-		   try {
-			   log_Mic_stuff("trying: DgnMicBtn := ComObjCreate(Dragon.MicBtn) start")
-			   DgnMicBtn := ComObjCreate("Dragon.MicBtn")
-			   DgnMicBtn.Register()
-			   DgnMicBtn.AutoRegister := 1
-			   DgnMicBtn.Enabled := 1
-			   log_Mic_stuff("OK: DgnMicBtn := ComObjCreate(Dragon.MicBtn)")
+                   try {
+                           log_Mic_stuff("trying: DgnMicBtn := ComObjCreate(Dragon.MicBtn) start")
+                           DgnMicBtn := ComObjCreate("Dragon.MicBtn")
+                           DgnMicBtn.Register()
+                           DgnMicBtn.AutoRegister := 1
+                           DgnMicBtn.Enabled := 1
+                           log_Mic_stuff("OK: DgnMicBtn := ComObjCreate(Dragon.MicBtn)")
 
-			   ;;OnExit("Cleanup_ComObjects_DgnEngine_and_DgnMicBtn_and_ExitApp")
-		   }
-		   catch e
-		   {
-			   emsg := "ERROR: caught: opening Dragon.MicBtn`n" . "`t" . exception_msg(e)
-			   log_Mic_stuff(emsg)
-			   throw emsg
-		   }
-	   }
-	   catch e {
-		   emsg := "ERROR: caught Exception in open_DgnMicBtn_MicBtn`n" . "`t" . exception_msg(e)
-		   log_Mic_stuff(emsg)
-		   throw emsg
-	   }
-	   log_Mic_stuff("end: open_DgnMicBtn_MicBtn")
+                           ;;OnExit("Cleanup_ComObjects_DgnEngine_and_DgnMicBtn_and_ExitApp")
+                   }
+                   catch e
+                   {
+                           emsg := "ERROR: caught: opening Dragon.MicBtn`n" . "`t" . exception_msg(e)
+                           log_Mic_stuff(emsg)
+                           throw emsg
+                   }
+           }
+           catch e {
+                   emsg := "ERROR: caught Exception in open_DgnMicBtn_MicBtn`n" . "`t" . exception_msg(e)
+                   log_Mic_stuff(emsg)
+                   throw emsg
+           }
+           log_Mic_stuff("end: open_DgnMicBtn_MicBtn")
    }
 
 
