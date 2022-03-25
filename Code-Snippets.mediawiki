@@ -23,3 +23,9 @@ Why am I sharing these snippets as wiki pages?  when I could just share the snip
 
 == [[snippet: Dragon microphone on/off]] ==
 
+== [[snippet: Kill all  printable characters]] ==
+I used to cope with problems in Thunderbird,  that occur when a speech command is misrecognized as dictation,
+but where  the application interprets that dictation as keyboard shortcuts that do not have control/alt/Windows key modifiers
+thereby producing a cascade of commands that can be disastrous
+
+

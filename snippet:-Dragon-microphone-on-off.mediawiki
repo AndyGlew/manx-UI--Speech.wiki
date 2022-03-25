@@ -83,7 +83,7 @@ right now.
 
 
 
-== Old Code to turn Dragon microphone on and off  using Dragon hotkeys ==
+= Old Code to turn Dragon microphone on and off  using Dragon hotkeys =
 
 This set of functions was my very first try, very old, and should no
 longer be used - or at least good no longer be used if the COM object
@@ -182,7 +182,7 @@ the COM object has occasionally cause Dragon to hang.
     }
 
 
-== Newer Code to turn Dragon mic on/off using COM object calls ==
+= Newer Code to turn Dragon mic on/off using COM object calls =
 
 Using Dragon hotkeys to turn the microphone on and off is suboptimal,
 because it can fail if the user has defined different Dragon hotkeys.
@@ -381,7 +381,7 @@ having to do that split.
 I am sure that many of the stalls and hangs and deadlocks arise
 because of my stupidity.
 
-Similarly,  stupid me suspect that many of the stalls and hangs and
+Similarly,  stupid me suspects that many of the stalls and hangs and
 deadlocks arise because of atomicity issues with respect to AutoHotKey
 events - e.g. having a timer to turn the microphone off occur while
 the existing code to turn the microphone off is running.
